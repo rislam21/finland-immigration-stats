@@ -89,7 +89,7 @@
   <div class="wrap">
     <p class="eyebrow">Finnish Immigration Service data · 2015 to today</p>
     <h1>Who gets to come to Finland, and how that's changing</h1>
-    <p class="lede">Applications and decisions from Migri's public statistics, pulled automatically twice a week. Approval rates, the effect of recent rule changes, where applicants come from, and trends in citizenship and asylum.</p>
+    <p class="lede">Applications and decisions from Migri's public statistics, pulled automatically twice a week. Approval rates, the effect of recent rule changes, where applicants come from, and trends in citizenship, asylum and permanent residence.</p>
     <p class="meta" id="meta">Loading data…</p>
   </div>
 </header>
@@ -98,6 +98,7 @@
   <a href="#rules">2 · Rule changes</a>
   <a href="#who">3 · Who is coming</a>
   <a href="#citizenship">4 · Citizenship &amp; asylum</a>
+  <a href="#permanent">5 · Permanent residence</a>
   <a href="#method">Method</a>
 </div></nav>
 
@@ -196,6 +197,33 @@
         <div class="legend" id="lg-asy"></div>
         <div class="chart"><canvas id="c-asy"></canvas></div>
         <details><summary>Show data</summary><div class="scroll" id="t-asy"></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="permanent">
+    <h2><span class="num">5</span>Permanent residence</h2>
+    <p class="intro">Applications for a permanent residence permit, including the long-term resident's EU permit (P-EU). From 8 January 2026 the general residence requirement went up from 4 to 6 years, with new language and work-history requirements.</p>
+    <div class="findings" id="f-perm"></div>
+    <div class="card">
+      <h3>Permanent residence applications per month</h3>
+      <p class="sub">Dashed line: stricter requirements for applications from 8 Jan 2026</p>
+      <div class="chart"><canvas id="c-perm"></canvas></div>
+      <details><summary>Show data</summary><div class="scroll" id="t-perm"></div></details>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <h3>Applications and decisions per year</h3>
+        <p class="sub" id="sub-permy"></p>
+        <div class="legend" id="lg-permy"></div>
+        <div class="chart"><canvas id="c-permy"></canvas></div>
+        <details><summary>Show data</summary><div class="scroll" id="t-permy"></div></details>
+      </div>
+      <div class="card">
+        <h3>Top 10 nationalities</h3>
+        <p class="sub" id="sub-permtop"></p>
+        <div class="chart"><canvas id="c-permtop"></canvas></div>
+        <details><summary>Show data</summary><div class="scroll" id="t-permtop"></div></details>
       </div>
     </div>
   </section>
@@ -439,6 +467,49 @@ fetch('data/insights.json').then(r => r.json()).then(D => {
     <li>People rushed to apply for citizenship before the 8-year rule: about ${fmt(Math.round(before / 50) * 50)} applications a month in Jul–Sep 2024, falling to about ${fmt(Math.round(after / 50) * 50)} a month in the first half of 2025.</li>
     <li>Citizenship approval was ${pct(cdFy.approval)} in ${fy} and ${pct(cdLast.approval)} so far in ${cdLast.year}${cdLast.year !== fy ? '*' : ''}.</li>
     <li>Asylum applications peaked at ${fmt(a15.applications)} in 2015 and have been ${fmt(aFy.applications)} in ${fy}. Decisions from the 2015 wave peaked in 2016, when only ${pct(a16.recognition_rate)} were granted protection; in ${fy} it was ${pct(aFy.recognition_rate)}.</li></ul>`;
+  // ---------- 5. Permanent residence
+  const pmo = D.permanent_apps_monthly.filter(r => r.month >= '2019-01');
+  new Chart($('c-perm'), {
+    type: 'line',
+    data: { labels: pmo.map(r => r.month), datasets: [{ label: 'Applications', data: pmo.map(r => r.count), borderColor: C.s1, backgroundColor: C.s1, ...lineDefaults }] },
+    options: { interaction: { mode: 'index', intersect: false },
+      scales: { x: { grid: { display: false }, ticks: { maxRotation: 0, autoSkip: false, callback(v) { const l = this.getLabelForValue(v); return l.endsWith('-01') ? l.slice(0, 4) : ''; } } }, y: { beginAtZero: true } },
+      plugins: { eventLines: { events: D.policy_events.filter(e => e.area === 'Permanent') }, tooltip: { callbacks: { title: c => monthName(c[0].label), label: c => ` ${fmt(c.raw)} applications` } } } },
+    plugins: [eventLines]
+  });
+  table('t-perm', [['Month', r => r.month], ['Applications', r => fmt(r.count)]], [...D.permanent_apps_monthly].reverse());
+
+  const py = D.permanent_yearly;
+  $('sub-permy').textContent = 'Permanent residence permits' + partial;
+  new Chart($('c-permy'), {
+    type: 'bar',
+    data: { labels: py.map(r => D.full_years.includes(r.year) ? r.year : r.year + '*'),
+      datasets: [['Applications', 'applications', C.s1], ['Decisions', 'decisions', C.s2]].map(([l, k, c]) => ({ label: l, data: py.map(r => r[k]), backgroundColor: c, borderRadius: 4, borderColor: C.surface, borderWidth: { left: 1, right: 1 } })) },
+    options: { interaction: { mode: 'index', intersect: false }, scales: { x: { grid: { display: false } }, y: { beginAtZero: true } },
+      plugins: { tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${fmt(c.raw)}`, footer: c => `Approval: ${pct(py[c[0].dataIndex].approval, 1)}` } } } }
+  });
+  legend('lg-permy', [['Applications', C.s1], ['Decisions', C.s2]]);
+  table('t-permy', [['Year', r => r.year], ['Applications', r => fmt(r.applications)], ['Decisions', r => fmt(r.decisions)], ['Positive', r => fmt(r.positive)], ['Negative', r => fmt(r.negative)], ['Approval', r => pct(r.approval, 1)]], py);
+
+  const ptop = D.permanent_top_countries_12m;
+  $('sub-permtop').textContent = `Permanent residence applications, ${p12}`;
+  new Chart($('c-permtop'), {
+    type: 'bar',
+    data: { labels: ptop.map(r => r.country.replace(', Islamic Republic of', '').replace(' Arab Republic', '')), datasets: [{ data: ptop.map(r => r.applications), backgroundColor: C.s1, borderRadius: 4, barPercentage: .75 }] },
+    options: { indexAxis: 'y', scales: { x: { beginAtZero: true }, y: { grid: { display: false } } }, plugins: { tooltip: { callbacks: { label: c => ` ${fmt(c.raw)} applications` } } } }
+  });
+  table('t-permtop', [['Nationality', r => r.country], ['Applications', r => fmt(r.applications)]], ptop);
+
+  const pk = D.permanent_peak_month, PY = D.permanent_ytd.rows, pyc = PY[PY.length - 1], pyp = PY[PY.length - 2];
+  const pLast = py[py.length - 1], pFy = py.find(r => r.year === fy);
+  const pmAll = Object.fromEntries(D.permanent_apps_monthly.map(r => [r.month, r.count]));
+  const pAfter = Object.entries(pmAll).filter(([m]) => m >= '2026-02');
+  const afterAvg = pAfter.length ? pAfter.reduce((s, [, v]) => s + v, 0) / pAfter.length : null;
+  $('f-perm').innerHTML = `<b>Key findings</b><ul>
+    <li>Applications rushed ahead of the stricter rules: ${monthName(pk.month)} had ${fmt(pk.applications)}, the highest month on record.${afterAvg ? ` Since February 2026 the average has been about ${fmt(Math.round(afterAvg / 50) * 50)} a month.` : ''}</li>
+    <li>Applications in ${D.permanent_ytd.months} ${pyc.year} are ${sign(pyc.applications / pyp.applications - 1)} on the same months of ${pyp.year}, so the new rules haven't cut demand yet. Many applicants already meet the 6-year requirement.</li>
+    <li>Decisions are lagging: ${fmt(pLast.decisions)} so far in ${pLast.year}${pLast.year !== fy ? '*' : ''} against ${fmt(pFy.decisions)} in ${fy}. Approval stays high (${pct(pLast.approval)}) but is edging down from ${pct(pFy.approval)}.</li>
+    <li>${ptop[0].country} is the largest group, followed by ${ptop.slice(1, 4).map(r => r.country).join(', ')}. The rise of South Asian countries likely reflects the 2019–2022 work and study arrivals now reaching the residence requirement.</li></ul>`;
 }).catch(err => { $('meta').textContent = 'Could not load data: ' + err; });
 </script>
 </body>

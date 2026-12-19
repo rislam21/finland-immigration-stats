@@ -207,6 +207,26 @@ def main() -> None:
     oy["applications"] = asy_a.groupby("year")["count"].sum()
     out["asylum_yearly"] = records(oy.reset_index().astype({"year": int}))
 
+    # ---------------- 5. Permanent residence -------------------------------
+    PERM = "Permanent residence permit"
+    pa = a[(a.level == "case_type") & (a.case_type_en == PERM) & (a.dimension == "total")]
+    out["permanent_apps_monthly"] = records(pa.groupby("month")["count"].sum().reset_index())
+    pd_ = d[(d.level == "case_type") & (d.case_type_en == PERM) & (d.dimension == "total")]
+    py = approval(pd_, ["year"]).join(pa.groupby("year")["count"].sum().rename("applications"))
+    out["permanent_yearly"] = records(py.reset_index())
+    pn = a[(a.level == "case_type") & (a.case_type_en == PERM) & (a.dimension == "nationality")
+           & a.month.isin(last12) & (a.dimension_value_en != "Unspecified")]
+    ptop = pn.groupby("dimension_value_en", observed=True)["count"].sum().nlargest(10)
+    out["permanent_top_countries_12m"] = [{"country": k, "applications": int(v)} for k, v in ptop.items()]
+    # Same-months comparison and the pre-rule rush
+    pm = pa.groupby("month")["count"].sum()
+    ytd_m = sorted(pa[pa.year == latest.year].month.dt.month.unique())
+    pytd = pa[pa.month.dt.month.isin(ytd_m)].groupby("year")["count"].sum()
+    out["permanent_ytd"] = {"months": f"Jan–{pd.Timestamp(2000, ytd_m[-1], 1):%b}",
+                            "rows": [{"year": int(y), "applications": int(v)} for y, v in pytd.items()]}
+    peak = pm.idxmax()
+    out["permanent_peak_month"] = {"month": peak.strftime("%Y-%m"), "applications": int(pm.max())}
+
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"wrote {OUT.relative_to(ROOT)} ({OUT.stat().st_size/1024:.0f} KB)")

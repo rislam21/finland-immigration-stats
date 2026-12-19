@@ -12,6 +12,7 @@ Build an automated pipeline on the Finnish Immigration Service's (Migri) public 
 2. How did applications move around Finland's 2024–2026 rule changes?
 3. Which nationalities apply, and on what grounds?
 4. What are the trends in citizenship and asylum?
+5. How did permanent residence applications respond to the January 2026 rule change? *(added in Phase 5)*
 
 Deliverables: a reproducible data pipeline, an analysis notebook, and a public website that updates itself.
 
@@ -120,6 +121,21 @@ Every code in the data also has a label (no unmapped codes).
 - It reads `docs/data/insights.json`, and the "key findings" sentences are **computed from the data in the browser**, so the text stays correct after each update.
 - Accessibility: legends on every multi-series chart, a "Show data" table under each chart, dark mode with its own palette, and works on mobile.
 - The workflow now reruns `analysis.py` whenever new data lands, so the site updates itself.
+
+---
+
+## Phase 5: Permanent residence (19 Dec 2026)
+
+Permanent residence permits were already in the data as their own case type (`Permanent residence permit`). It covers the national permanent permit and the long-term resident's EU permit (P-EU). This phase adds them as a fifth analysis to `analysis.py`, the website (section 5) and the notebook.
+
+**Findings (data through Nov 2026)**
+
+- Applications peaked in **December 2025 at 2,407**, the highest month on record, just before stricter rules applied to applications from 8 Jan 2026 (6-year residence requirement instead of 4, plus language and work history).
+- Demand hasn't dropped: about 1,550 applications a month since February 2026, and Jan–Nov 2026 is **+8%** on the same months of 2025 (17,545 vs 16,308).
+- Decisions lag: 11,759 in Jan–Nov 2026 against 14,912 in 2025. Approval is still high but edging down (95.1% in 2025 → 93.6% in 2026).
+- Largest applicant groups in the last 12 months: Russia, India, the Philippines, Pakistan and Bangladesh. In 2025 the list was Russia, Ukraine, Iraq, Syria, India. The shift towards South Asia likely reflects the 2019–2022 work and study arrivals reaching the residence requirement (an interpretation, not tested).
+
+Most 2026 decisions are probably still on applications filed under the old rules, so the real effect of the new requirements should show in 2027 data.
 
 ---
 

@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-19T03:05:36+00:00",
+ "generated_at_utc": "2026-12-19T03:36:19+00:00",
  "latest_month": "2026-11",
  "first_month": "2015-01",
  "last12": [
@@ -2759,5 +2759,776 @@
    "recognition_rate": 0.5455,
    "applications": 2139
   }
- ]
+ ],
+ "permanent_apps_monthly": [
+  {
+   "month": "2015-01",
+   "count": 588
+  },
+  {
+   "month": "2015-02",
+   "count": 557
+  },
+  {
+   "month": "2015-03",
+   "count": 636
+  },
+  {
+   "month": "2015-04",
+   "count": 569
+  },
+  {
+   "month": "2015-05",
+   "count": 603
+  },
+  {
+   "month": "2015-06",
+   "count": 517
+  },
+  {
+   "month": "2015-07",
+   "count": 576
+  },
+  {
+   "month": "2015-08",
+   "count": 521
+  },
+  {
+   "month": "2015-09",
+   "count": 544
+  },
+  {
+   "month": "2015-10",
+   "count": 685
+  },
+  {
+   "month": "2015-11",
+   "count": 625
+  },
+  {
+   "month": "2015-12",
+   "count": 562
+  },
+  {
+   "month": "2016-01",
+   "count": 591
+  },
+  {
+   "month": "2016-02",
+   "count": 746
+  },
+  {
+   "month": "2016-03",
+   "count": 709
+  },
+  {
+   "month": "2016-04",
+   "count": 739
+  },
+  {
+   "month": "2016-05",
+   "count": 683
+  },
+  {
+   "month": "2016-06",
+   "count": 704
+  },
+  {
+   "month": "2016-07",
+   "count": 608
+  },
+  {
+   "month": "2016-08",
+   "count": 828
+  },
+  {
+   "month": "2016-09",
+   "count": 846
+  },
+  {
+   "month": "2016-10",
+   "count": 902
+  },
+  {
+   "month": "2016-11",
+   "count": 888
+  },
+  {
+   "month": "2016-12",
+   "count": 468
+  },
+  {
+   "month": "2017-01",
+   "count": 568
+  },
+  {
+   "month": "2017-02",
+   "count": 751
+  },
+  {
+   "month": "2017-03",
+   "count": 862
+  },
+  {
+   "month": "2017-04",
+   "count": 573
+  },
+  {
+   "month": "2017-05",
+   "count": 690
+  },
+  {
+   "month": "2017-06",
+   "count": 634
+  },
+  {
+   "month": "2017-07",
+   "count": 584
+  },
+  {
+   "month": "2017-08",
+   "count": 837
+  },
+  {
+   "month": "2017-09",
+   "count": 915
+  },
+  {
+   "month": "2017-10",
+   "count": 1032
+  },
+  {
+   "month": "2017-11",
+   "count": 822
+  },
+  {
+   "month": "2017-12",
+   "count": 596
+  },
+  {
+   "month": "2018-01",
+   "count": 794
+  },
+  {
+   "month": "2018-02",
+   "count": 824
+  },
+  {
+   "month": "2018-03",
+   "count": 756
+  },
+  {
+   "month": "2018-04",
+   "count": 772
+  },
+  {
+   "month": "2018-05",
+   "count": 712
+  },
+  {
+   "month": "2018-06",
+   "count": 640
+  },
+  {
+   "month": "2018-07",
+   "count": 595
+  },
+  {
+   "month": "2018-08",
+   "count": 723
+  },
+  {
+   "month": "2018-09",
+   "count": 673
+  },
+  {
+   "month": "2018-10",
+   "count": 979
+  },
+  {
+   "month": "2018-11",
+   "count": 752
+  },
+  {
+   "month": "2018-12",
+   "count": 497
+  },
+  {
+   "month": "2019-01",
+   "count": 804
+  },
+  {
+   "month": "2019-02",
+   "count": 743
+  },
+  {
+   "month": "2019-03",
+   "count": 847
+  },
+  {
+   "month": "2019-04",
+   "count": 728
+  },
+  {
+   "month": "2019-05",
+   "count": 841
+  },
+  {
+   "month": "2019-06",
+   "count": 807
+  },
+  {
+   "month": "2019-07",
+   "count": 898
+  },
+  {
+   "month": "2019-08",
+   "count": 1028
+  },
+  {
+   "month": "2019-09",
+   "count": 1215
+  },
+  {
+   "month": "2019-10",
+   "count": 1446
+  },
+  {
+   "month": "2019-11",
+   "count": 1361
+  },
+  {
+   "month": "2019-12",
+   "count": 1101
+  },
+  {
+   "month": "2020-01",
+   "count": 1053
+  },
+  {
+   "month": "2020-02",
+   "count": 1083
+  },
+  {
+   "month": "2020-03",
+   "count": 1096
+  },
+  {
+   "month": "2020-04",
+   "count": 880
+  },
+  {
+   "month": "2020-05",
+   "count": 908
+  },
+  {
+   "month": "2020-06",
+   "count": 1023
+  },
+  {
+   "month": "2020-07",
+   "count": 961
+  },
+  {
+   "month": "2020-08",
+   "count": 965
+  },
+  {
+   "month": "2020-09",
+   "count": 1426
+  },
+  {
+   "month": "2020-10",
+   "count": 1212
+  },
+  {
+   "month": "2020-11",
+   "count": 1225
+  },
+  {
+   "month": "2020-12",
+   "count": 1032
+  },
+  {
+   "month": "2021-01",
+   "count": 941
+  },
+  {
+   "month": "2021-02",
+   "count": 1046
+  },
+  {
+   "month": "2021-03",
+   "count": 1368
+  },
+  {
+   "month": "2021-04",
+   "count": 1220
+  },
+  {
+   "month": "2021-05",
+   "count": 1308
+  },
+  {
+   "month": "2021-06",
+   "count": 1234
+  },
+  {
+   "month": "2021-07",
+   "count": 1141
+  },
+  {
+   "month": "2021-08",
+   "count": 1165
+  },
+  {
+   "month": "2021-09",
+   "count": 1104
+  },
+  {
+   "month": "2021-10",
+   "count": 1064
+  },
+  {
+   "month": "2021-11",
+   "count": 1103
+  },
+  {
+   "month": "2021-12",
+   "count": 840
+  },
+  {
+   "month": "2022-01",
+   "count": 923
+  },
+  {
+   "month": "2022-02",
+   "count": 1053
+  },
+  {
+   "month": "2022-03",
+   "count": 1275
+  },
+  {
+   "month": "2022-04",
+   "count": 1065
+  },
+  {
+   "month": "2022-05",
+   "count": 1144
+  },
+  {
+   "month": "2022-06",
+   "count": 1177
+  },
+  {
+   "month": "2022-07",
+   "count": 1118
+  },
+  {
+   "month": "2022-08",
+   "count": 1277
+  },
+  {
+   "month": "2022-09",
+   "count": 1102
+  },
+  {
+   "month": "2022-10",
+   "count": 1153
+  },
+  {
+   "month": "2022-11",
+   "count": 1163
+  },
+  {
+   "month": "2022-12",
+   "count": 984
+  },
+  {
+   "month": "2023-01",
+   "count": 1023
+  },
+  {
+   "month": "2023-02",
+   "count": 1093
+  },
+  {
+   "month": "2023-03",
+   "count": 1377
+  },
+  {
+   "month": "2023-04",
+   "count": 1227
+  },
+  {
+   "month": "2023-05",
+   "count": 1402
+  },
+  {
+   "month": "2023-06",
+   "count": 1610
+  },
+  {
+   "month": "2023-07",
+   "count": 1863
+  },
+  {
+   "month": "2023-08",
+   "count": 1960
+  },
+  {
+   "month": "2023-09",
+   "count": 1356
+  },
+  {
+   "month": "2023-10",
+   "count": 1580
+  },
+  {
+   "month": "2023-11",
+   "count": 1542
+  },
+  {
+   "month": "2023-12",
+   "count": 1215
+  },
+  {
+   "month": "2024-01",
+   "count": 1412
+  },
+  {
+   "month": "2024-02",
+   "count": 1367
+  },
+  {
+   "month": "2024-03",
+   "count": 1219
+  },
+  {
+   "month": "2024-04",
+   "count": 1340
+  },
+  {
+   "month": "2024-05",
+   "count": 1346
+  },
+  {
+   "month": "2024-06",
+   "count": 1207
+  },
+  {
+   "month": "2024-07",
+   "count": 1424
+  },
+  {
+   "month": "2024-08",
+   "count": 1540
+  },
+  {
+   "month": "2024-09",
+   "count": 1588
+  },
+  {
+   "month": "2024-10",
+   "count": 1641
+  },
+  {
+   "month": "2024-11",
+   "count": 1220
+  },
+  {
+   "month": "2024-12",
+   "count": 1051
+  },
+  {
+   "month": "2025-01",
+   "count": 1211
+  },
+  {
+   "month": "2025-02",
+   "count": 1221
+  },
+  {
+   "month": "2025-03",
+   "count": 1338
+  },
+  {
+   "month": "2025-04",
+   "count": 1380
+  },
+  {
+   "month": "2025-05",
+   "count": 1609
+  },
+  {
+   "month": "2025-06",
+   "count": 1324
+  },
+  {
+   "month": "2025-07",
+   "count": 1547
+  },
+  {
+   "month": "2025-08",
+   "count": 1418
+  },
+  {
+   "month": "2025-09",
+   "count": 1775
+  },
+  {
+   "month": "2025-10",
+   "count": 1687
+  },
+  {
+   "month": "2025-11",
+   "count": 1798
+  },
+  {
+   "month": "2025-12",
+   "count": 2407
+  },
+  {
+   "month": "2026-01",
+   "count": 2090
+  },
+  {
+   "month": "2026-02",
+   "count": 1539
+  },
+  {
+   "month": "2026-03",
+   "count": 1817
+  },
+  {
+   "month": "2026-04",
+   "count": 1271
+  },
+  {
+   "month": "2026-05",
+   "count": 1374
+  },
+  {
+   "month": "2026-06",
+   "count": 1352
+  },
+  {
+   "month": "2026-07",
+   "count": 1575
+  },
+  {
+   "month": "2026-08",
+   "count": 1404
+  },
+  {
+   "month": "2026-09",
+   "count": 1829
+  },
+  {
+   "month": "2026-10",
+   "count": 1536
+  },
+  {
+   "month": "2026-11",
+   "count": 1758
+  }
+ ],
+ "permanent_yearly": [
+  {
+   "year": 2015,
+   "positive": 7100,
+   "negative": 209,
+   "decisions": 7309,
+   "approval": 0.9714,
+   "applications": 6983
+  },
+  {
+   "year": 2016,
+   "positive": 7340,
+   "negative": 157,
+   "decisions": 7497,
+   "approval": 0.9791,
+   "applications": 8712
+  },
+  {
+   "year": 2017,
+   "positive": 9187,
+   "negative": 217,
+   "decisions": 9404,
+   "approval": 0.9769,
+   "applications": 8864
+  },
+  {
+   "year": 2018,
+   "positive": 8409,
+   "negative": 475,
+   "decisions": 8884,
+   "approval": 0.9465,
+   "applications": 8717
+  },
+  {
+   "year": 2019,
+   "positive": 10132,
+   "negative": 792,
+   "decisions": 10924,
+   "approval": 0.9275,
+   "applications": 11819
+  },
+  {
+   "year": 2020,
+   "positive": 11491,
+   "negative": 616,
+   "decisions": 12305,
+   "approval": 0.9491,
+   "applications": 12864
+  },
+  {
+   "year": 2021,
+   "positive": 11563,
+   "negative": 551,
+   "decisions": 12234,
+   "approval": 0.9545,
+   "applications": 13534
+  },
+  {
+   "year": 2022,
+   "positive": 11358,
+   "negative": 518,
+   "decisions": 12092,
+   "approval": 0.9564,
+   "applications": 13434
+  },
+  {
+   "year": 2023,
+   "positive": 16273,
+   "negative": 567,
+   "decisions": 17129,
+   "approval": 0.9663,
+   "applications": 17248
+  },
+  {
+   "year": 2024,
+   "positive": 14750,
+   "negative": 637,
+   "decisions": 15677,
+   "approval": 0.9586,
+   "applications": 16355
+  },
+  {
+   "year": 2025,
+   "positive": 13993,
+   "negative": 727,
+   "decisions": 14912,
+   "approval": 0.9506,
+   "applications": 18715
+  },
+  {
+   "year": 2026,
+   "positive": 10804,
+   "negative": 742,
+   "decisions": 11759,
+   "approval": 0.9357,
+   "applications": 17545
+  }
+ ],
+ "permanent_top_countries_12m": [
+  {
+   "country": "Russian Federation",
+   "applications": 2517
+  },
+  {
+   "country": "India",
+   "applications": 1679
+  },
+  {
+   "country": "Philippines",
+   "applications": 1530
+  },
+  {
+   "country": "Pakistan",
+   "applications": 1464
+  },
+  {
+   "country": "Bangladesh",
+   "applications": 1173
+  },
+  {
+   "country": "Ukraine",
+   "applications": 882
+  },
+  {
+   "country": "Kosovo",
+   "applications": 802
+  },
+  {
+   "country": "Iran, Islamic Republic of",
+   "applications": 797
+  },
+  {
+   "country": "China",
+   "applications": 758
+  },
+  {
+   "country": "Sri Lanka",
+   "applications": 728
+  }
+ ],
+ "permanent_ytd": {
+  "months": "Jan–Nov",
+  "rows": [
+   {
+    "year": 2015,
+    "applications": 6421
+   },
+   {
+    "year": 2016,
+    "applications": 8244
+   },
+   {
+    "year": 2017,
+    "applications": 8268
+   },
+   {
+    "year": 2018,
+    "applications": 8220
+   },
+   {
+    "year": 2019,
+    "applications": 10718
+   },
+   {
+    "year": 2020,
+    "applications": 11832
+   },
+   {
+    "year": 2021,
+    "applications": 12694
+   },
+   {
+    "year": 2022,
+    "applications": 12450
+   },
+   {
+    "year": 2023,
+    "applications": 16033
+   },
+   {
+    "year": 2024,
+    "applications": 15304
+   },
+   {
+    "year": 2025,
+    "applications": 16308
+   },
+   {
+    "year": 2026,
+    "applications": 17545
+   }
+  ]
+ },
+ "permanent_peak_month": {
+  "month": "2025-12",
+  "applications": 2407
+ }
 }

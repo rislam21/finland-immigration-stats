@@ -156,6 +156,23 @@ plt.title("Asylum decisions by outcome (latest year partial)"); plt.xlabel(""); 
 oy["recognition_rate"] = oy["Protection granted"] / (oy["Protection granted"] + oy["Rejected"])
 oy["applications"] = a[(a.level == "case_type") & (a.case_type_en == "Asylum applications") & (a.dimension == "total")].groupby("year")["count"].sum()
 oy[["applications"] + order + ["recognition_rate"]].style.format("{:,.0f}").format("{:.0%}", subset=["recognition_rate"])"""),
+md("## 5. Permanent residence\nPermanent residence permits, including the long-term resident's EU permit (P-EU). From 8 Jan 2026: 6-year residence requirement (was 4), plus language and work-history requirements."),
+code("""PERM = "Permanent residence permit"
+pa = a[(a.level == "case_type") & (a.case_type_en == PERM) & (a.dimension == "total")]
+pm = pa.groupby("month")["count"].sum()
+ax = pm[pm.index >= "2019-01-01"].plot(color="#257de0", lw=1.8)
+ax.axvline(pd.Timestamp("2026-01-08"), color="#888", ls="--", lw=1)
+ax.set_title("Permanent residence applications per month (dashed: stricter rules, 8 Jan 2026)"); ax.set_xlabel("")
+plt.show()
+print(f"Peak month: {pm.idxmax():%b %Y} ({pm.max():,}) | average since Feb 2026: {pm['2026-02':].mean():,.0f}/month")
+pdx = d[(d.level == "case_type") & (d.case_type_en == PERM) & (d.dimension == "total")]
+py = approval(pdx, "year").join(pa.groupby("year")["count"].sum().rename("applications"))
+py[["applications", "decisions", "positive", "negative", "approval"]].style.format("{:,.0f}").format("{:.1%}", subset=["approval"])"""),
+code("""pn = a[(a.level == "case_type") & (a.case_type_en == PERM) & (a.dimension == "nationality")
+       & a.month.isin(last12) & (a.dimension_value_en != "Unspecified")]
+pn.groupby("dimension_value_en", observed=True)["count"].sum().nlargest(10).sort_values().plot.barh(color="#257de0", width=.75, figsize=(8, 4.5))
+plt.title("Top 10 nationalities, permanent residence applications, last 12 months"); plt.ylabel(""); plt.show()"""),
+md("""Applications peaked in December 2025, just before the stricter rules, and have stayed high since. Many applicants already meet the 6-year requirement. Decisions lag applications, so most 2026 decisions are probably still on applications filed under the old rules."""),
 md("""The 2015 asylum wave shows up as a 2016 peak in decisions, when most were rejected. Since 2017, roughly half to 60% of decisions on the merits have granted some form of protection.
 
 ## Caveats
