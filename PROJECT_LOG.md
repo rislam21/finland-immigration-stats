@@ -13,6 +13,7 @@ Build an automated pipeline on the Finnish Immigration Service's (Migri) public 
 3. Which nationalities apply, and on what grounds?
 4. What are the trends in citizenship and asylum?
 5. How did permanent residence applications respond to the January 2026 rule change? *(added in Phase 5)*
+6. How many applications come from abroad vs from people already in Finland? *(added in Phase 6)*
 
 Deliverables: a reproducible data pipeline, an analysis notebook, and a public website that updates itself.
 
@@ -136,6 +137,29 @@ Permanent residence permits were already in the data as their own case type (`Pe
 - Largest applicant groups in the last 12 months: Russia, India, the Philippines, Pakistan and Bangladesh. In 2025 the list was Russia, Ukraine, Iraq, Syria, India. The shift towards South Asia likely reflects the 2019–2022 work and study arrivals reaching the residence requirement (an interpretation, not tested).
 
 Most 2026 decisions are probably still on applications filed under the old rules, so the real effect of the new requirements should show in 2027 data.
+
+---
+
+## Phase 6: Arriving vs staying (19 Dec 2026)
+
+**Question:** how many applications are submitted from abroad, and how many inside Finland?
+
+**Problem:** the Migri data has **no "place of submission" field**. None of the 137 grounds labels or other codes record it.
+
+**Workaround: permit type as a stand-in.** Migri itself describes a first residence permit as one that immigrants usually apply for from abroad before moving, and work permits must as a rule be applied for abroad. Extended and permanent permits are applied for by people already living in Finland. So:
+
+- First residence permit → **≈ from abroad** (upper bound; some are applied for in Finland)
+- Extended + permanent permit → **in Finland**
+
+Rolling 12-month totals are used for the trend chart, because student first permits peak every summer.
+
+**Findings (data through Nov 2026)**
+
+- In 2022, first-permit applications were 53% higher than extensions (51,367 vs 33,552). By 2024–2025 the two were about level.
+- Jan–Nov 2026 vs Jan–Nov 2025: first permits **−20%**, extensions **+13%**, permanent permits **+8%**.
+- In the 12 months to Nov 2026, about **65%** of these applications came from people already in Finland.
+
+**For an exact split:** Migri does custom statistics requests for a fee (tietopalvelut(at)migri.fi). Applications by place of submission (Finnish mission/VFS abroad vs Migri service point in Finland) could be asked for.
 
 ---
 

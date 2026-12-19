@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-19T03:36:19+00:00",
+ "generated_at_utc": "2026-12-19T03:50:47+00:00",
  "latest_month": "2026-11",
  "first_month": "2015-01",
  "last12": [
@@ -3530,5 +3530,955 @@
  "permanent_peak_month": {
   "month": "2025-12",
   "applications": 2407
- }
+ },
+ "arrive_stay_rolling12": [
+  {
+   "month": "2015-12",
+   "First permit (≈ from abroad)": 22870,
+   "Extended permit (in Finland)": 27367,
+   "Permanent permit (in Finland)": 6983
+  },
+  {
+   "month": "2016-01",
+   "First permit (≈ from abroad)": 22897,
+   "Extended permit (in Finland)": 27270,
+   "Permanent permit (in Finland)": 6986
+  },
+  {
+   "month": "2016-02",
+   "First permit (≈ from abroad)": 22935,
+   "Extended permit (in Finland)": 27447,
+   "Permanent permit (in Finland)": 7175
+  },
+  {
+   "month": "2016-03",
+   "First permit (≈ from abroad)": 22924,
+   "Extended permit (in Finland)": 27267,
+   "Permanent permit (in Finland)": 7248
+  },
+  {
+   "month": "2016-04",
+   "First permit (≈ from abroad)": 22982,
+   "Extended permit (in Finland)": 27021,
+   "Permanent permit (in Finland)": 7418
+  },
+  {
+   "month": "2016-05",
+   "First permit (≈ from abroad)": 23303,
+   "Extended permit (in Finland)": 27030,
+   "Permanent permit (in Finland)": 7498
+  },
+  {
+   "month": "2016-06",
+   "First permit (≈ from abroad)": 24320,
+   "Extended permit (in Finland)": 27205,
+   "Permanent permit (in Finland)": 7685
+  },
+  {
+   "month": "2016-07",
+   "First permit (≈ from abroad)": 24198,
+   "Extended permit (in Finland)": 27053,
+   "Permanent permit (in Finland)": 7717
+  },
+  {
+   "month": "2016-08",
+   "First permit (≈ from abroad)": 24402,
+   "Extended permit (in Finland)": 27168,
+   "Permanent permit (in Finland)": 8024
+  },
+  {
+   "month": "2016-09",
+   "First permit (≈ from abroad)": 24757,
+   "Extended permit (in Finland)": 27164,
+   "Permanent permit (in Finland)": 8326
+  },
+  {
+   "month": "2016-10",
+   "First permit (≈ from abroad)": 25099,
+   "Extended permit (in Finland)": 27313,
+   "Permanent permit (in Finland)": 8543
+  },
+  {
+   "month": "2016-11",
+   "First permit (≈ from abroad)": 25617,
+   "Extended permit (in Finland)": 27549,
+   "Permanent permit (in Finland)": 8806
+  },
+  {
+   "month": "2016-12",
+   "First permit (≈ from abroad)": 26066,
+   "Extended permit (in Finland)": 27077,
+   "Permanent permit (in Finland)": 8712
+  },
+  {
+   "month": "2017-01",
+   "First permit (≈ from abroad)": 26302,
+   "Extended permit (in Finland)": 26954,
+   "Permanent permit (in Finland)": 8689
+  },
+  {
+   "month": "2017-02",
+   "First permit (≈ from abroad)": 26566,
+   "Extended permit (in Finland)": 26895,
+   "Permanent permit (in Finland)": 8694
+  },
+  {
+   "month": "2017-03",
+   "First permit (≈ from abroad)": 27104,
+   "Extended permit (in Finland)": 27164,
+   "Permanent permit (in Finland)": 8847
+  },
+  {
+   "month": "2017-04",
+   "First permit (≈ from abroad)": 27695,
+   "Extended permit (in Finland)": 27010,
+   "Permanent permit (in Finland)": 8681
+  },
+  {
+   "month": "2017-05",
+   "First permit (≈ from abroad)": 27697,
+   "Extended permit (in Finland)": 27444,
+   "Permanent permit (in Finland)": 8688
+  },
+  {
+   "month": "2017-06",
+   "First permit (≈ from abroad)": 26618,
+   "Extended permit (in Finland)": 27913,
+   "Permanent permit (in Finland)": 8618
+  },
+  {
+   "month": "2017-07",
+   "First permit (≈ from abroad)": 26534,
+   "Extended permit (in Finland)": 28022,
+   "Permanent permit (in Finland)": 8594
+  },
+  {
+   "month": "2017-08",
+   "First permit (≈ from abroad)": 26569,
+   "Extended permit (in Finland)": 28644,
+   "Permanent permit (in Finland)": 8603
+  },
+  {
+   "month": "2017-09",
+   "First permit (≈ from abroad)": 26527,
+   "Extended permit (in Finland)": 29107,
+   "Permanent permit (in Finland)": 8672
+  },
+  {
+   "month": "2017-10",
+   "First permit (≈ from abroad)": 26652,
+   "Extended permit (in Finland)": 29535,
+   "Permanent permit (in Finland)": 8802
+  },
+  {
+   "month": "2017-11",
+   "First permit (≈ from abroad)": 26578,
+   "Extended permit (in Finland)": 29472,
+   "Permanent permit (in Finland)": 8736
+  },
+  {
+   "month": "2017-12",
+   "First permit (≈ from abroad)": 26349,
+   "Extended permit (in Finland)": 29954,
+   "Permanent permit (in Finland)": 8864
+  },
+  {
+   "month": "2018-01",
+   "First permit (≈ from abroad)": 26543,
+   "Extended permit (in Finland)": 30408,
+   "Permanent permit (in Finland)": 9090
+  },
+  {
+   "month": "2018-02",
+   "First permit (≈ from abroad)": 26776,
+   "Extended permit (in Finland)": 30738,
+   "Permanent permit (in Finland)": 9163
+  },
+  {
+   "month": "2018-03",
+   "First permit (≈ from abroad)": 26740,
+   "Extended permit (in Finland)": 30780,
+   "Permanent permit (in Finland)": 9057
+  },
+  {
+   "month": "2018-04",
+   "First permit (≈ from abroad)": 26895,
+   "Extended permit (in Finland)": 30914,
+   "Permanent permit (in Finland)": 9256
+  },
+  {
+   "month": "2018-05",
+   "First permit (≈ from abroad)": 27134,
+   "Extended permit (in Finland)": 30643,
+   "Permanent permit (in Finland)": 9278
+  },
+  {
+   "month": "2018-06",
+   "First permit (≈ from abroad)": 27379,
+   "Extended permit (in Finland)": 30209,
+   "Permanent permit (in Finland)": 9284
+  },
+  {
+   "month": "2018-07",
+   "First permit (≈ from abroad)": 27499,
+   "Extended permit (in Finland)": 30292,
+   "Permanent permit (in Finland)": 9295
+  },
+  {
+   "month": "2018-08",
+   "First permit (≈ from abroad)": 27747,
+   "Extended permit (in Finland)": 29674,
+   "Permanent permit (in Finland)": 9181
+  },
+  {
+   "month": "2018-09",
+   "First permit (≈ from abroad)": 27854,
+   "Extended permit (in Finland)": 29003,
+   "Permanent permit (in Finland)": 8939
+  },
+  {
+   "month": "2018-10",
+   "First permit (≈ from abroad)": 28116,
+   "Extended permit (in Finland)": 29121,
+   "Permanent permit (in Finland)": 8886
+  },
+  {
+   "month": "2018-11",
+   "First permit (≈ from abroad)": 28442,
+   "Extended permit (in Finland)": 29079,
+   "Permanent permit (in Finland)": 8816
+  },
+  {
+   "month": "2018-12",
+   "First permit (≈ from abroad)": 28610,
+   "Extended permit (in Finland)": 29054,
+   "Permanent permit (in Finland)": 8717
+  },
+  {
+   "month": "2019-01",
+   "First permit (≈ from abroad)": 28824,
+   "Extended permit (in Finland)": 28929,
+   "Permanent permit (in Finland)": 8727
+  },
+  {
+   "month": "2019-02",
+   "First permit (≈ from abroad)": 28893,
+   "Extended permit (in Finland)": 28492,
+   "Permanent permit (in Finland)": 8646
+  },
+  {
+   "month": "2019-03",
+   "First permit (≈ from abroad)": 29036,
+   "Extended permit (in Finland)": 28016,
+   "Permanent permit (in Finland)": 8737
+  },
+  {
+   "month": "2019-04",
+   "First permit (≈ from abroad)": 28995,
+   "Extended permit (in Finland)": 27711,
+   "Permanent permit (in Finland)": 8693
+  },
+  {
+   "month": "2019-05",
+   "First permit (≈ from abroad)": 29370,
+   "Extended permit (in Finland)": 27384,
+   "Permanent permit (in Finland)": 8822
+  },
+  {
+   "month": "2019-06",
+   "First permit (≈ from abroad)": 29602,
+   "Extended permit (in Finland)": 27161,
+   "Permanent permit (in Finland)": 8989
+  },
+  {
+   "month": "2019-07",
+   "First permit (≈ from abroad)": 30092,
+   "Extended permit (in Finland)": 27116,
+   "Permanent permit (in Finland)": 9292
+  },
+  {
+   "month": "2019-08",
+   "First permit (≈ from abroad)": 30365,
+   "Extended permit (in Finland)": 27068,
+   "Permanent permit (in Finland)": 9597
+  },
+  {
+   "month": "2019-09",
+   "First permit (≈ from abroad)": 30658,
+   "Extended permit (in Finland)": 27218,
+   "Permanent permit (in Finland)": 10139
+  },
+  {
+   "month": "2019-10",
+   "First permit (≈ from abroad)": 30907,
+   "Extended permit (in Finland)": 27130,
+   "Permanent permit (in Finland)": 10606
+  },
+  {
+   "month": "2019-11",
+   "First permit (≈ from abroad)": 30969,
+   "Extended permit (in Finland)": 27573,
+   "Permanent permit (in Finland)": 11215
+  },
+  {
+   "month": "2019-12",
+   "First permit (≈ from abroad)": 31510,
+   "Extended permit (in Finland)": 27988,
+   "Permanent permit (in Finland)": 11819
+  },
+  {
+   "month": "2020-01",
+   "First permit (≈ from abroad)": 31813,
+   "Extended permit (in Finland)": 28062,
+   "Permanent permit (in Finland)": 12068
+  },
+  {
+   "month": "2020-02",
+   "First permit (≈ from abroad)": 32254,
+   "Extended permit (in Finland)": 28339,
+   "Permanent permit (in Finland)": 12408
+  },
+  {
+   "month": "2020-03",
+   "First permit (≈ from abroad)": 31810,
+   "Extended permit (in Finland)": 28614,
+   "Permanent permit (in Finland)": 12657
+  },
+  {
+   "month": "2020-04",
+   "First permit (≈ from abroad)": 30261,
+   "Extended permit (in Finland)": 28229,
+   "Permanent permit (in Finland)": 12809
+  },
+  {
+   "month": "2020-05",
+   "First permit (≈ from abroad)": 27992,
+   "Extended permit (in Finland)": 27525,
+   "Permanent permit (in Finland)": 12876
+  },
+  {
+   "month": "2020-06",
+   "First permit (≈ from abroad)": 25645,
+   "Extended permit (in Finland)": 27596,
+   "Permanent permit (in Finland)": 13092
+  },
+  {
+   "month": "2020-07",
+   "First permit (≈ from abroad)": 23985,
+   "Extended permit (in Finland)": 27374,
+   "Permanent permit (in Finland)": 13155
+  },
+  {
+   "month": "2020-08",
+   "First permit (≈ from abroad)": 22955,
+   "Extended permit (in Finland)": 26990,
+   "Permanent permit (in Finland)": 13092
+  },
+  {
+   "month": "2020-09",
+   "First permit (≈ from abroad)": 22551,
+   "Extended permit (in Finland)": 28258,
+   "Permanent permit (in Finland)": 13303
+  },
+  {
+   "month": "2020-10",
+   "First permit (≈ from abroad)": 22220,
+   "Extended permit (in Finland)": 28924,
+   "Permanent permit (in Finland)": 13069
+  },
+  {
+   "month": "2020-11",
+   "First permit (≈ from abroad)": 21636,
+   "Extended permit (in Finland)": 29529,
+   "Permanent permit (in Finland)": 12933
+  },
+  {
+   "month": "2020-12",
+   "First permit (≈ from abroad)": 21160,
+   "Extended permit (in Finland)": 30161,
+   "Permanent permit (in Finland)": 12864
+  },
+  {
+   "month": "2021-01",
+   "First permit (≈ from abroad)": 20804,
+   "Extended permit (in Finland)": 30462,
+   "Permanent permit (in Finland)": 12752
+  },
+  {
+   "month": "2021-02",
+   "First permit (≈ from abroad)": 20594,
+   "Extended permit (in Finland)": 30798,
+   "Permanent permit (in Finland)": 12715
+  },
+  {
+   "month": "2021-03",
+   "First permit (≈ from abroad)": 21291,
+   "Extended permit (in Finland)": 31435,
+   "Permanent permit (in Finland)": 12987
+  },
+  {
+   "month": "2021-04",
+   "First permit (≈ from abroad)": 22819,
+   "Extended permit (in Finland)": 32135,
+   "Permanent permit (in Finland)": 13327
+  },
+  {
+   "month": "2021-05",
+   "First permit (≈ from abroad)": 24617,
+   "Extended permit (in Finland)": 32851,
+   "Permanent permit (in Finland)": 13727
+  },
+  {
+   "month": "2021-06",
+   "First permit (≈ from abroad)": 27004,
+   "Extended permit (in Finland)": 32874,
+   "Permanent permit (in Finland)": 13938
+  },
+  {
+   "month": "2021-07",
+   "First permit (≈ from abroad)": 28292,
+   "Extended permit (in Finland)": 32933,
+   "Permanent permit (in Finland)": 14118
+  },
+  {
+   "month": "2021-08",
+   "First permit (≈ from abroad)": 29668,
+   "Extended permit (in Finland)": 33102,
+   "Permanent permit (in Finland)": 14318
+  },
+  {
+   "month": "2021-09",
+   "First permit (≈ from abroad)": 31236,
+   "Extended permit (in Finland)": 32533,
+   "Permanent permit (in Finland)": 13996
+  },
+  {
+   "month": "2021-10",
+   "First permit (≈ from abroad)": 32370,
+   "Extended permit (in Finland)": 31997,
+   "Permanent permit (in Finland)": 13848
+  },
+  {
+   "month": "2021-11",
+   "First permit (≈ from abroad)": 34199,
+   "Extended permit (in Finland)": 31592,
+   "Permanent permit (in Finland)": 13726
+  },
+  {
+   "month": "2021-12",
+   "First permit (≈ from abroad)": 36206,
+   "Extended permit (in Finland)": 30930,
+   "Permanent permit (in Finland)": 13534
+  },
+  {
+   "month": "2022-01",
+   "First permit (≈ from abroad)": 37283,
+   "Extended permit (in Finland)": 30721,
+   "Permanent permit (in Finland)": 13516
+  },
+  {
+   "month": "2022-02",
+   "First permit (≈ from abroad)": 38450,
+   "Extended permit (in Finland)": 30422,
+   "Permanent permit (in Finland)": 13523
+  },
+  {
+   "month": "2022-03",
+   "First permit (≈ from abroad)": 39911,
+   "Extended permit (in Finland)": 30440,
+   "Permanent permit (in Finland)": 13430
+  },
+  {
+   "month": "2022-04",
+   "First permit (≈ from abroad)": 41097,
+   "Extended permit (in Finland)": 30369,
+   "Permanent permit (in Finland)": 13275
+  },
+  {
+   "month": "2022-05",
+   "First permit (≈ from abroad)": 43010,
+   "Extended permit (in Finland)": 30602,
+   "Permanent permit (in Finland)": 13111
+  },
+  {
+   "month": "2022-06",
+   "First permit (≈ from abroad)": 45490,
+   "Extended permit (in Finland)": 30768,
+   "Permanent permit (in Finland)": 13054
+  },
+  {
+   "month": "2022-07",
+   "First permit (≈ from abroad)": 48070,
+   "Extended permit (in Finland)": 31089,
+   "Permanent permit (in Finland)": 13031
+  },
+  {
+   "month": "2022-08",
+   "First permit (≈ from abroad)": 50536,
+   "Extended permit (in Finland)": 31843,
+   "Permanent permit (in Finland)": 13143
+  },
+  {
+   "month": "2022-09",
+   "First permit (≈ from abroad)": 51003,
+   "Extended permit (in Finland)": 31996,
+   "Permanent permit (in Finland)": 13141
+  },
+  {
+   "month": "2022-10",
+   "First permit (≈ from abroad)": 51631,
+   "Extended permit (in Finland)": 32362,
+   "Permanent permit (in Finland)": 13230
+  },
+  {
+   "month": "2022-11",
+   "First permit (≈ from abroad)": 51988,
+   "Extended permit (in Finland)": 32988,
+   "Permanent permit (in Finland)": 13290
+  },
+  {
+   "month": "2022-12",
+   "First permit (≈ from abroad)": 51367,
+   "Extended permit (in Finland)": 33552,
+   "Permanent permit (in Finland)": 13434
+  },
+  {
+   "month": "2023-01",
+   "First permit (≈ from abroad)": 51442,
+   "Extended permit (in Finland)": 34413,
+   "Permanent permit (in Finland)": 13534
+  },
+  {
+   "month": "2023-02",
+   "First permit (≈ from abroad)": 51562,
+   "Extended permit (in Finland)": 35173,
+   "Permanent permit (in Finland)": 13574
+  },
+  {
+   "month": "2023-03",
+   "First permit (≈ from abroad)": 51621,
+   "Extended permit (in Finland)": 36121,
+   "Permanent permit (in Finland)": 13676
+  },
+  {
+   "month": "2023-04",
+   "First permit (≈ from abroad)": 52229,
+   "Extended permit (in Finland)": 36728,
+   "Permanent permit (in Finland)": 13838
+  },
+  {
+   "month": "2023-05",
+   "First permit (≈ from abroad)": 53652,
+   "Extended permit (in Finland)": 37880,
+   "Permanent permit (in Finland)": 14096
+  },
+  {
+   "month": "2023-06",
+   "First permit (≈ from abroad)": 53926,
+   "Extended permit (in Finland)": 40058,
+   "Permanent permit (in Finland)": 14529
+  },
+  {
+   "month": "2023-07",
+   "First permit (≈ from abroad)": 53724,
+   "Extended permit (in Finland)": 40633,
+   "Permanent permit (in Finland)": 15274
+  },
+  {
+   "month": "2023-08",
+   "First permit (≈ from abroad)": 53295,
+   "Extended permit (in Finland)": 41018,
+   "Permanent permit (in Finland)": 15957
+  },
+  {
+   "month": "2023-09",
+   "First permit (≈ from abroad)": 53449,
+   "Extended permit (in Finland)": 41500,
+   "Permanent permit (in Finland)": 16211
+  },
+  {
+   "month": "2023-10",
+   "First permit (≈ from abroad)": 53453,
+   "Extended permit (in Finland)": 42571,
+   "Permanent permit (in Finland)": 16638
+  },
+  {
+   "month": "2023-11",
+   "First permit (≈ from abroad)": 53222,
+   "Extended permit (in Finland)": 43116,
+   "Permanent permit (in Finland)": 17017
+  },
+  {
+   "month": "2023-12",
+   "First permit (≈ from abroad)": 52942,
+   "Extended permit (in Finland)": 43379,
+   "Permanent permit (in Finland)": 17248
+  },
+  {
+   "month": "2024-01",
+   "First permit (≈ from abroad)": 53205,
+   "Extended permit (in Finland)": 44867,
+   "Permanent permit (in Finland)": 17637
+  },
+  {
+   "month": "2024-02",
+   "First permit (≈ from abroad)": 53213,
+   "Extended permit (in Finland)": 46152,
+   "Permanent permit (in Finland)": 17911
+  },
+  {
+   "month": "2024-03",
+   "First permit (≈ from abroad)": 53077,
+   "Extended permit (in Finland)": 46267,
+   "Permanent permit (in Finland)": 17753
+  },
+  {
+   "month": "2024-04",
+   "First permit (≈ from abroad)": 53600,
+   "Extended permit (in Finland)": 47546,
+   "Permanent permit (in Finland)": 17866
+  },
+  {
+   "month": "2024-05",
+   "First permit (≈ from abroad)": 53677,
+   "Extended permit (in Finland)": 48624,
+   "Permanent permit (in Finland)": 17810
+  },
+  {
+   "month": "2024-06",
+   "First permit (≈ from abroad)": 54137,
+   "Extended permit (in Finland)": 48964,
+   "Permanent permit (in Finland)": 17407
+  },
+  {
+   "month": "2024-07",
+   "First permit (≈ from abroad)": 54160,
+   "Extended permit (in Finland)": 50540,
+   "Permanent permit (in Finland)": 16968
+  },
+  {
+   "month": "2024-08",
+   "First permit (≈ from abroad)": 53843,
+   "Extended permit (in Finland)": 51698,
+   "Permanent permit (in Finland)": 16548
+  },
+  {
+   "month": "2024-09",
+   "First permit (≈ from abroad)": 54001,
+   "Extended permit (in Finland)": 52941,
+   "Permanent permit (in Finland)": 16780
+  },
+  {
+   "month": "2024-10",
+   "First permit (≈ from abroad)": 54498,
+   "Extended permit (in Finland)": 53802,
+   "Permanent permit (in Finland)": 16841
+  },
+  {
+   "month": "2024-11",
+   "First permit (≈ from abroad)": 54314,
+   "Extended permit (in Finland)": 54284,
+   "Permanent permit (in Finland)": 16519
+  },
+  {
+   "month": "2024-12",
+   "First permit (≈ from abroad)": 54629,
+   "Extended permit (in Finland)": 55071,
+   "Permanent permit (in Finland)": 16355
+  },
+  {
+   "month": "2025-01",
+   "First permit (≈ from abroad)": 55019,
+   "Extended permit (in Finland)": 54530,
+   "Permanent permit (in Finland)": 16154
+  },
+  {
+   "month": "2025-02",
+   "First permit (≈ from abroad)": 55257,
+   "Extended permit (in Finland)": 54183,
+   "Permanent permit (in Finland)": 16008
+  },
+  {
+   "month": "2025-03",
+   "First permit (≈ from abroad)": 55104,
+   "Extended permit (in Finland)": 54286,
+   "Permanent permit (in Finland)": 16127
+  },
+  {
+   "month": "2025-04",
+   "First permit (≈ from abroad)": 54355,
+   "Extended permit (in Finland)": 53730,
+   "Permanent permit (in Finland)": 16167
+  },
+  {
+   "month": "2025-05",
+   "First permit (≈ from abroad)": 53538,
+   "Extended permit (in Finland)": 53643,
+   "Permanent permit (in Finland)": 16430
+  },
+  {
+   "month": "2025-06",
+   "First permit (≈ from abroad)": 52793,
+   "Extended permit (in Finland)": 53745,
+   "Permanent permit (in Finland)": 16547
+  },
+  {
+   "month": "2025-07",
+   "First permit (≈ from abroad)": 52854,
+   "Extended permit (in Finland)": 54013,
+   "Permanent permit (in Finland)": 16670
+  },
+  {
+   "month": "2025-08",
+   "First permit (≈ from abroad)": 52731,
+   "Extended permit (in Finland)": 52722,
+   "Permanent permit (in Finland)": 16548
+  },
+  {
+   "month": "2025-09",
+   "First permit (≈ from abroad)": 51838,
+   "Extended permit (in Finland)": 52082,
+   "Permanent permit (in Finland)": 16735
+  },
+  {
+   "month": "2025-10",
+   "First permit (≈ from abroad)": 50685,
+   "Extended permit (in Finland)": 51500,
+   "Permanent permit (in Finland)": 16781
+  },
+  {
+   "month": "2025-11",
+   "First permit (≈ from abroad)": 50484,
+   "Extended permit (in Finland)": 51047,
+   "Permanent permit (in Finland)": 17359
+  },
+  {
+   "month": "2025-12",
+   "First permit (≈ from abroad)": 50226,
+   "Extended permit (in Finland)": 50337,
+   "Permanent permit (in Finland)": 18715
+  },
+  {
+   "month": "2026-01",
+   "First permit (≈ from abroad)": 49558,
+   "Extended permit (in Finland)": 50714,
+   "Permanent permit (in Finland)": 19594
+  },
+  {
+   "month": "2026-02",
+   "First permit (≈ from abroad)": 49164,
+   "Extended permit (in Finland)": 51171,
+   "Permanent permit (in Finland)": 19912
+  },
+  {
+   "month": "2026-03",
+   "First permit (≈ from abroad)": 48592,
+   "Extended permit (in Finland)": 52076,
+   "Permanent permit (in Finland)": 20391
+  },
+  {
+   "month": "2026-04",
+   "First permit (≈ from abroad)": 48706,
+   "Extended permit (in Finland)": 52787,
+   "Permanent permit (in Finland)": 20282
+  },
+  {
+   "month": "2026-05",
+   "First permit (≈ from abroad)": 47423,
+   "Extended permit (in Finland)": 52911,
+   "Permanent permit (in Finland)": 20047
+  },
+  {
+   "month": "2026-06",
+   "First permit (≈ from abroad)": 45608,
+   "Extended permit (in Finland)": 52511,
+   "Permanent permit (in Finland)": 20075
+  },
+  {
+   "month": "2026-07",
+   "First permit (≈ from abroad)": 43425,
+   "Extended permit (in Finland)": 51843,
+   "Permanent permit (in Finland)": 20103
+  },
+  {
+   "month": "2026-08",
+   "First permit (≈ from abroad)": 41733,
+   "Extended permit (in Finland)": 52936,
+   "Permanent permit (in Finland)": 20089
+  },
+  {
+   "month": "2026-09",
+   "First permit (≈ from abroad)": 41430,
+   "Extended permit (in Finland)": 54441,
+   "Permanent permit (in Finland)": 20143
+  },
+  {
+   "month": "2026-10",
+   "First permit (≈ from abroad)": 41312,
+   "Extended permit (in Finland)": 54595,
+   "Permanent permit (in Finland)": 19992
+  },
+  {
+   "month": "2026-11",
+   "First permit (≈ from abroad)": 40844,
+   "Extended permit (in Finland)": 56518,
+   "Permanent permit (in Finland)": 19952
+  }
+ ],
+ "arrive_stay_yearly": [
+  {
+   "year": 2015,
+   "First permit (≈ from abroad)": 22870,
+   "Extended permit (in Finland)": 27367,
+   "Permanent permit (in Finland)": 6983
+  },
+  {
+   "year": 2016,
+   "First permit (≈ from abroad)": 26066,
+   "Extended permit (in Finland)": 27077,
+   "Permanent permit (in Finland)": 8712
+  },
+  {
+   "year": 2017,
+   "First permit (≈ from abroad)": 26349,
+   "Extended permit (in Finland)": 29954,
+   "Permanent permit (in Finland)": 8864
+  },
+  {
+   "year": 2018,
+   "First permit (≈ from abroad)": 28610,
+   "Extended permit (in Finland)": 29054,
+   "Permanent permit (in Finland)": 8717
+  },
+  {
+   "year": 2019,
+   "First permit (≈ from abroad)": 31510,
+   "Extended permit (in Finland)": 27988,
+   "Permanent permit (in Finland)": 11819
+  },
+  {
+   "year": 2020,
+   "First permit (≈ from abroad)": 21160,
+   "Extended permit (in Finland)": 30161,
+   "Permanent permit (in Finland)": 12864
+  },
+  {
+   "year": 2021,
+   "First permit (≈ from abroad)": 36206,
+   "Extended permit (in Finland)": 30930,
+   "Permanent permit (in Finland)": 13534
+  },
+  {
+   "year": 2022,
+   "First permit (≈ from abroad)": 51367,
+   "Extended permit (in Finland)": 33552,
+   "Permanent permit (in Finland)": 13434
+  },
+  {
+   "year": 2023,
+   "First permit (≈ from abroad)": 52942,
+   "Extended permit (in Finland)": 43379,
+   "Permanent permit (in Finland)": 17248
+  },
+  {
+   "year": 2024,
+   "First permit (≈ from abroad)": 54629,
+   "Extended permit (in Finland)": 55071,
+   "Permanent permit (in Finland)": 16355
+  },
+  {
+   "year": 2025,
+   "First permit (≈ from abroad)": 50226,
+   "Extended permit (in Finland)": 50337,
+   "Permanent permit (in Finland)": 18715
+  },
+  {
+   "year": 2026,
+   "First permit (≈ from abroad)": 37595,
+   "Extended permit (in Finland)": 53329,
+   "Permanent permit (in Finland)": 17545
+  }
+ ],
+ "arrive_stay_ytd": {
+  "months": "Jan–Nov",
+  "rows": [
+   {
+    "year": 2015,
+    "First permit (≈ from abroad)": 21237,
+    "Extended permit (in Finland)": 25452,
+    "Permanent permit (in Finland)": 6421
+   },
+   {
+    "year": 2016,
+    "First permit (≈ from abroad)": 23984,
+    "Extended permit (in Finland)": 25634,
+    "Permanent permit (in Finland)": 8244
+   },
+   {
+    "year": 2017,
+    "First permit (≈ from abroad)": 24496,
+    "Extended permit (in Finland)": 28029,
+    "Permanent permit (in Finland)": 8268
+   },
+   {
+    "year": 2018,
+    "First permit (≈ from abroad)": 26589,
+    "Extended permit (in Finland)": 27154,
+    "Permanent permit (in Finland)": 8220
+   },
+   {
+    "year": 2019,
+    "First permit (≈ from abroad)": 28948,
+    "Extended permit (in Finland)": 25673,
+    "Permanent permit (in Finland)": 10718
+   },
+   {
+    "year": 2020,
+    "First permit (≈ from abroad)": 19074,
+    "Extended permit (in Finland)": 27214,
+    "Permanent permit (in Finland)": 11832
+   },
+   {
+    "year": 2021,
+    "First permit (≈ from abroad)": 32113,
+    "Extended permit (in Finland)": 28645,
+    "Permanent permit (in Finland)": 12694
+   },
+   {
+    "year": 2022,
+    "First permit (≈ from abroad)": 47895,
+    "Extended permit (in Finland)": 30703,
+    "Permanent permit (in Finland)": 12450
+   },
+   {
+    "year": 2023,
+    "First permit (≈ from abroad)": 49750,
+    "Extended permit (in Finland)": 40267,
+    "Permanent permit (in Finland)": 16033
+   },
+   {
+    "year": 2024,
+    "First permit (≈ from abroad)": 51122,
+    "Extended permit (in Finland)": 51172,
+    "Permanent permit (in Finland)": 15304
+   },
+   {
+    "year": 2025,
+    "First permit (≈ from abroad)": 46977,
+    "Extended permit (in Finland)": 47148,
+    "Permanent permit (in Finland)": 16308
+   },
+   {
+    "year": 2026,
+    "First permit (≈ from abroad)": 37595,
+    "Extended permit (in Finland)": 53329,
+    "Permanent permit (in Finland)": 17545
+   }
+  ]
+ },
+ "arrive_stay_labels": [
+  "First permit (≈ from abroad)",
+  "Extended permit (in Finland)",
+  "Permanent permit (in Finland)"
+ ]
 }

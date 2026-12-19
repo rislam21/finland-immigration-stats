@@ -11,6 +11,7 @@ Monthly applications and decisions handled by the Finnish Immigration Service (M
 3. **Who is coming:** top nationalities, their grounds for applying, and how the mix has shifted
 4. **Citizenship and asylum:** the rush before the 8-year rule, approval rates and asylum outcomes
 5. **Permanent residence:** the rush before the January 2026 rules, the decision backlog and top nationalities
+6. **Arriving vs staying:** applications from abroad vs from people already in Finland (estimated from permit type, since Migri doesn't publish place of submission)
 
 Headline findings (data through Nov 2026) are in the [project log](PROJECT_LOG.md#phase-3-analysis-19-dec-2026). The website recomputes them after every update.
 
@@ -30,7 +31,7 @@ statistics.migri.fi ──► fetch_migri.py ──► data/processed/*.parquet 
 ```
 
 - `scripts/fetch_migri.py` finds the service's current data file (its name changes on every update), downloads it, flattens the tree into long format and adds English labels.
-- `scripts/analysis.py` computes the five analyses into `docs/data/insights.json`.
+- `scripts/analysis.py` computes the six analyses into `docs/data/insights.json`.
 - `docs/index.html` is the website (GitHub Pages, `docs/` folder). It draws the charts and writes the findings from that JSON.
 - `scripts/build_notebook.py` regenerates and runs the notebook.
 - A GitHub Action (`.github/workflows/update-data.yml`) runs twice a week. When Migri has published new numbers, it commits the data and rebuilds the website data.

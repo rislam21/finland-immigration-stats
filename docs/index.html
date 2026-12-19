@@ -89,7 +89,7 @@
   <div class="wrap">
     <p class="eyebrow">Finnish Immigration Service data · 2015 to today</p>
     <h1>Who gets to come to Finland, and how that's changing</h1>
-    <p class="lede">Applications and decisions from Migri's public statistics, pulled automatically twice a week. Approval rates, the effect of recent rule changes, where applicants come from, and trends in citizenship, asylum and permanent residence.</p>
+    <p class="lede">Applications and decisions from Migri's public statistics, pulled automatically twice a week. Approval rates, the effect of recent rule changes, where applicants come from, trends in citizenship, asylum and permanent residence, and how many applicants are arriving vs already here.</p>
     <p class="meta" id="meta">Loading data…</p>
   </div>
 </header>
@@ -99,6 +99,7 @@
   <a href="#who">3 · Who is coming</a>
   <a href="#citizenship">4 · Citizenship &amp; asylum</a>
   <a href="#permanent">5 · Permanent residence</a>
+  <a href="#arriving">6 · Arriving vs staying</a>
   <a href="#method">Method</a>
 </div></nav>
 
@@ -225,6 +226,26 @@
         <div class="chart"><canvas id="c-permtop"></canvas></div>
         <details><summary>Show data</summary><div class="scroll" id="t-permtop"></div></details>
       </div>
+    </div>
+  </section>
+
+  <section id="arriving">
+    <h2><span class="num">6</span>Arriving vs staying</h2>
+    <p class="intro"><b>An estimate.</b> Migri doesn't publish where an application was submitted. A first residence permit is usually applied for from abroad, before moving to Finland; extended and permanent permits are applied for by people already living here. So permit type is used as a stand-in for "from abroad" vs "in Finland". Some first permits are applied for inside Finland, so the abroad figure is an upper bound.</p>
+    <div class="findings" id="f-arr"></div>
+    <div class="card">
+      <h3>Applications by permit type, rolling 12-month total</h3>
+      <p class="sub">Each point is the total for the 12 months up to that month, which removes the summer student peak</p>
+      <div class="legend" id="lg-arr"></div>
+      <div class="chart"><canvas id="c-arr"></canvas></div>
+      <details><summary>Show data</summary><div class="scroll" id="t-arr"></div></details>
+    </div>
+    <div class="card">
+      <h3 id="h-arrytd">Same months, different years</h3>
+      <p class="sub" id="sub-arrytd"></p>
+      <div class="legend" id="lg-arrytd"></div>
+      <div class="chart"><canvas id="c-arrytd"></canvas></div>
+      <details><summary>Show data</summary><div class="scroll" id="t-arrytd"></div></details>
     </div>
   </section>
 
@@ -510,6 +531,39 @@ fetch('data/insights.json').then(r => r.json()).then(D => {
     <li>Applications in ${D.permanent_ytd.months} ${pyc.year} are ${sign(pyc.applications / pyp.applications - 1)} on the same months of ${pyp.year}, so the new rules haven't cut demand yet. Many applicants already meet the 6-year requirement.</li>
     <li>Decisions are lagging: ${fmt(pLast.decisions)} so far in ${pLast.year}${pLast.year !== fy ? '*' : ''} against ${fmt(pFy.decisions)} in ${fy}. Approval stays high (${pct(pLast.approval)}) but is edging down from ${pct(pFy.approval)}.</li>
     <li>${ptop[0].country} is the largest group, followed by ${ptop.slice(1, 4).map(r => r.country).join(', ')}. The rise of South Asian countries likely reflects the 2019–2022 work and study arrivals now reaching the residence requirement.</li></ul>`;
+  // ---------- 6. Arriving vs staying
+  const AL = D.arrive_stay_labels, ACOL = [C.s1, C.s2, C.s3];
+  const ar = D.arrive_stay_rolling12.filter(r => r.month >= '2016-01');
+  new Chart($('c-arr'), {
+    type: 'line',
+    data: { labels: ar.map(r => r.month), datasets: AL.map((k, i) => ({ label: k, data: ar.map(r => r[k]), borderColor: ACOL[i], backgroundColor: ACOL[i], ...lineDefaults })) },
+    options: { interaction: { mode: 'index', intersect: false },
+      scales: { x: { grid: { display: false }, ticks: { maxRotation: 0, autoSkip: false, callback(v) { const l = this.getLabelForValue(v); return l.endsWith('-01') ? l.slice(0, 4) : ''; } } }, y: { beginAtZero: true } },
+      plugins: { tooltip: { callbacks: { title: c => '12 months to ' + monthName(c[0].label), label: c => ` ${c.dataset.label}: ${fmt(c.raw)}` } } } }
+  });
+  legend('lg-arr', AL.map((k, i) => [k, ACOL[i]]));
+  table('t-arr', [['12 months to', r => r.month], ...AL.map(k => [k, r => fmt(r[k])])], [...D.arrive_stay_rolling12].reverse());
+
+  const AY = D.arrive_stay_ytd, ayr = AY.rows.slice(-5);
+  $('h-arrytd').textContent = `${AY.months}: from abroad vs in Finland`;
+  $('sub-arrytd').textContent = `Applications in ${AY.months} of each year`;
+  new Chart($('c-arrytd'), {
+    type: 'bar',
+    data: { labels: ayr.map(r => r.year), datasets: AL.map((k, i) => ({ label: k, data: ayr.map(r => r[k]), backgroundColor: ACOL[i], borderRadius: 4, borderColor: C.surface, borderWidth: { left: 1, right: 1 } })) },
+    options: { interaction: { mode: 'index', intersect: false }, scales: { x: { grid: { display: false } }, y: { beginAtZero: true } },
+      plugins: { tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${fmt(c.raw)}` } } } }
+  });
+  legend('lg-arrytd', AL.map((k, i) => [k, ACOL[i]]));
+  table('t-arrytd', [['Year', r => r.year], ...AL.map(k => [k, r => fmt(r[k])])], AY.rows);
+
+  const [kF, kE, kP] = AL, ry = D.arrive_stay_yearly;
+  const y22 = ry.find(r => r.year === 2022), aCur = AY.rows[AY.rows.length - 1], aPrev = AY.rows[AY.rows.length - 2];
+  const lastR = ar[ar.length - 1];
+  const inF = r => r[kE] + r[kP];
+  $('f-arr').innerHTML = `<b>Key findings</b><ul>
+    <li>In 2022, first-permit applications (≈ from abroad) were ${pct(y22[kF] / y22[kE] - 1)} higher than extensions. By 2024–2025 the two were about level.</li>
+    <li>In ${AY.months} ${aCur.year}, first-permit applications are ${sign(aCur[kF] / aPrev[kF] - 1)} on ${aPrev.year}, while extensions are ${sign(aCur[kE] / aPrev[kE] - 1)} and permanent permits ${sign(aCur[kP] / aPrev[kP] - 1)}.</li>
+    <li>In the 12 months to ${monthName(lastR.month)}, about ${pct(inF(lastR) / (inF(lastR) + lastR[kF]))} of these applications came from people already in Finland (extended + permanent). Fewer people are applying from abroad, while more people already here are applying to stay.</li></ul>`;
 }).catch(err => { $('meta').textContent = 'Could not load data: ' + err; });
 </script>
 </body>

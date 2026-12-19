@@ -173,6 +173,19 @@ code("""pn = a[(a.level == "case_type") & (a.case_type_en == PERM) & (a.dimensio
 pn.groupby("dimension_value_en", observed=True)["count"].sum().nlargest(10).sort_values().plot.barh(color="#257de0", width=.75, figsize=(8, 4.5))
 plt.title("Top 10 nationalities, permanent residence applications, last 12 months"); plt.ylabel(""); plt.show()"""),
 md("""Applications peaked in December 2025, just before the stricter rules, and have stayed high since. Many applicants already meet the 6-year requirement. Decisions lag applications, so most 2026 decisions are probably still on applications filed under the old rules."""),
+md("## 6. Arriving vs staying (estimate)\nMigri has no 'place of submission' field. First permits are usually applied for from abroad; extended and permanent permits by people already in Finland. Permit type is used as a stand-in, so treat this as an estimate."),
+code("""TYPES = {"First residence permit to Finland": "First (≈ abroad)", "Extended residence permit": "Extended (in Finland)",
+         "Permanent residence permit": "Permanent (in Finland)"}
+at = a[(a.level == "case_type") & (a.dimension == "total") & a.case_type_en.isin(TYPES)]
+tm = at.pivot_table(index="month", columns="case_type_en", values="count", aggfunc="sum", observed=True).fillna(0).rename(columns=TYPES)[list(TYPES.values())]
+roll = tm.rolling(12).sum().dropna()
+ax = roll[roll.index >= "2016-01-01"].plot(color=["#257de0", "#f47230", "#00b894"], lw=2)
+ax.set_title("Applications by permit type, rolling 12-month total"); ax.set_xlabel(""); ax.legend(title="")
+plt.show()
+ytd_t = tm[tm.index.month.isin(months)].groupby(tm[tm.index.month.isin(months)].index.year).sum().astype(int)
+ytd_t["share in Finland"] = (ytd_t.iloc[:, 1] + ytd_t.iloc[:, 2]) / ytd_t.sum(axis=1)
+ytd_t.tail(5).style.format("{:,.0f}").format("{:.0%}", subset=["share in Finland"])"""),
+md("""Applications from abroad (first permits) peaked in 2022–2024 and are now falling, while extensions and permanent permits keep rising. A growing share of Migri's work comes from people already living in Finland."""),
 md("""The 2015 asylum wave shows up as a 2016 peak in decisions, when most were rejected. Since 2017, roughly half to 60% of decisions on the merits have granted some form of protection.
 
 ## Caveats

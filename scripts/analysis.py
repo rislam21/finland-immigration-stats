@@ -227,6 +227,24 @@ def main() -> None:
     peak = pm.idxmax()
     out["permanent_peak_month"] = {"month": peak.strftime("%Y-%m"), "applications": int(pm.max())}
 
+    # ---------------- 6. Arriving vs staying (estimate by permit type) -----
+    # Migri has no "place of submission" field. First permits are usually applied
+    # for from abroad; extended and permanent permits by people already in Finland.
+    TYPES = {"First residence permit to Finland": "First permit (≈ from abroad)",
+             "Extended residence permit": "Extended permit (in Finland)",
+             "Permanent residence permit": "Permanent permit (in Finland)"}
+    at = a[(a.level == "case_type") & (a.dimension == "total") & a.case_type_en.isin(TYPES)]
+    tm = (at.pivot_table(index="month", columns="case_type_en", values="count", aggfunc="sum", observed=True)
+          .fillna(0).rename(columns=TYPES)[list(TYPES.values())])
+    roll = tm.rolling(12).sum().dropna().astype(int)  # rolling 12-month totals smooth out seasonality
+    out["arrive_stay_rolling12"] = records(roll.reset_index())
+    ty = tm.groupby(tm.index.year).sum().astype(int)
+    ty_ytd = tm[tm.index.month.isin(ytd_m)].groupby(tm[tm.index.month.isin(ytd_m)].index.year).sum().astype(int)
+    out["arrive_stay_yearly"] = records(ty.rename_axis("year").reset_index())
+    out["arrive_stay_ytd"] = {"months": f"Jan–{pd.Timestamp(2000, ytd_m[-1], 1):%b}",
+                              "rows": records(ty_ytd.rename_axis("year").reset_index())}
+    out["arrive_stay_labels"] = list(TYPES.values())
+
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"wrote {OUT.relative_to(ROOT)} ({OUT.stat().st_size/1024:.0f} KB)")
