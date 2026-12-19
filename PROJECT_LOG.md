@@ -163,6 +163,23 @@ Rolling 12-month totals are used for the trend chart, because student first perm
 
 ---
 
+## Phase 7: Website redesign (19 Dec 2026)
+
+Three template options were mocked up as interactive designs: an **editorial story** (A), a **dark dashboard** (B) and a **country explorer** (C). The chosen direction was **A with C's country picker built in as a chapter**.
+
+**What changed on the site**
+
+- Editorial layout: a big headline, a strip of four key numbers, a sticky chapter menu, and six chapters with alternating backgrounds. Headings use Space Grotesk and body text Inter.
+- **Chapter 1** gets a route picker (Work / Studies / Family) that highlights that line on the approval chart and shows its latest rate.
+- **Chapter 2** shows the same-months comparison as small-multiple bars, one panel per route.
+- **Chapter 3 is the new country explorer.** You pick one of the eight largest nationalities, and the page shows its applications, approval rate, work-permit approval before → now, a per-year history, and why people apply (work / studies / family). A comparison table highlights the selected country.
+- The **headline and every finding are computed from the data in the browser**, including each country's short description. So the text stays correct after each automatic update. The headline only claims "fewer applying from abroad, more staying" while the data shows it.
+- Dark mode, mobile layout, "Show data" tables under each chart and keyboard-usable controls are kept.
+
+**Data:** `analysis.py` now also writes `country_profiles` (the top 8 countries for the last 12 months: grounds mix, approval, work-permit approval for both 12-month periods where each has at least 100 decisions, and yearly history).
+
+---
+
 ## Next ideas
 
 - Processing times (Migri publishes these separately)

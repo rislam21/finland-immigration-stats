@@ -8,7 +8,7 @@ Monthly applications and decisions handled by the Finnish Immigration Service (M
 
 1. **Approval rates:** first residence permits by grounds (work, studies, family) and by nationality
 2. **Rule changes:** monthly applications around Finland's 2024–2026 rule changes
-3. **Who is coming:** top nationalities, their grounds for applying, and how the mix has shifted
+3. **Who is coming:** an interactive country explorer for the top nationalities (applications, approval, why they apply), and how the mix has shifted
 4. **Citizenship and asylum:** the rush before the 8-year rule, approval rates and asylum outcomes
 5. **Permanent residence:** the rush before the January 2026 rules, the decision backlog and top nationalities
 6. **Arriving vs staying:** applications from abroad vs from people already in Finland (estimated from permit type, since Migri doesn't publish place of submission)

@@ -245,6 +245,36 @@ def main() -> None:
                               "rows": records(ty_ytd.rename_axis("year").reset_index())}
     out["arrive_stay_labels"] = list(TYPES.values())
 
+    # ---------------- Country explorer profiles (top 8, last 12 months) -----
+    top8 = top.index[:8].tolist()
+    prof_mix = (a[(a.level == "basis_level") & (a.case_type_en == FIRST) & (a.dimension == "nationality")
+                  & a.month.isin(last12) & a.dimension_value_en.isin(top8)]
+                .pivot_table(index="dimension_value_en", columns="basis_level_en", values="count",
+                             aggfunc="sum", observed=True).fillna(0))
+    appr_all = approval(fn, ["dimension_value_en"])  # first permits, all grounds, last 12 months
+    hist = (fnat[fnat.dimension_value_en.isin(top8) & fnat.year.isin(full_years)]
+            .pivot_table(index="dimension_value_en", columns="year", values="count", aggfunc="sum",
+                         observed=True).fillna(0).astype(int))
+    w_now_all = approval(fw[fw.month.isin(last12)], ["dimension_value_en"])
+    w_prev_all = approval(fw[fw.month.isin(prev12)], ["dimension_value_en"])
+    profiles = []
+    for rank, c in enumerate(top8, 1):
+        mix_row = prof_mix.loc[c] if c in prof_mix.index else pd.Series(dtype=float)
+        work_ok = (c in w_now_all.index and c in w_prev_all.index
+                   and w_now_all.loc[c, "decisions"] >= 100 and w_prev_all.loc[c, "decisions"] >= 100)
+        profiles.append({
+            "country": c, "rank": rank, "applications": int(top[c]),
+            "work": int(mix_row.get("Work", 0)), "studies": int(mix_row.get("Studies", 0)),
+            "family": int(mix_row.get("Family", 0)),
+            "other": int(mix_row.drop([g for g in GROUNDS if g in mix_row.index]).sum()) if len(mix_row) else 0,
+            "approval": round(float(appr_all.loc[c, "approval"]), 4) if c in appr_all.index else None,
+            "decisions": int(appr_all.loc[c, "decisions"]) if c in appr_all.index else 0,
+            "work_approval": round(float(w_now_all.loc[c, "approval"]), 4) if work_ok else None,
+            "work_approval_prev": round(float(w_prev_all.loc[c, "approval"]), 4) if work_ok else None,
+            "history": {str(y): int(v) for y, v in hist.loc[c].items()} if c in hist.index else {},
+        })
+    out["country_profiles"] = profiles
+
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"wrote {OUT.relative_to(ROOT)} ({OUT.stat().st_size/1024:.0f} KB)")
