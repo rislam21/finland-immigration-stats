@@ -1,6 +1,17 @@
 # Finland Immigration Statistics
 
-Monthly applications and decisions handled by the Finnish Immigration Service (Migri), January 2015 onwards. The data is pulled automatically from [statistics.migri.fi](https://statistics.migri.fi) and stored as tidy Parquet tables for analysis.
+Monthly applications and decisions handled by the Finnish Immigration Service (Migri), January 2015 onwards. The data is pulled automatically from [statistics.migri.fi](https://statistics.migri.fi), stored as tidy Parquet tables and analysed.
+
+**🌐 Website:** [rislam21.github.io/finland-immigration-stats](https://rislam21.github.io/finland-immigration-stats/) · **📓 Notebook:** [`notebooks/analysis.ipynb`](notebooks/analysis.ipynb) · **📝 Project log:** [`PROJECT_LOG.md`](PROJECT_LOG.md)
+
+## Analyses
+
+1. **Approval rates:** first residence permits by grounds (work, studies, family) and by nationality
+2. **Rule changes:** monthly applications around Finland's 2024–2026 rule changes
+3. **Who is coming:** top nationalities, their grounds for applying, and how the mix has shifted
+4. **Citizenship and asylum:** the rush before the 8-year rule, approval rates and asylum outcomes
+
+Headline findings (data through Nov 2026) are in the [project log](PROJECT_LOG.md#phase-3-analysis-19-dec-2026). The website recomputes them after every update.
 
 ## What's covered
 
@@ -12,16 +23,31 @@ Monthly applications and decisions handled by the Finnish Immigration Service (M
 
 ## How it works
 
-`scripts/fetch_migri.py` finds the service's current data file (its name changes on every update), downloads it, flattens the tree into long format and adds English labels. A GitHub Action (`.github/workflows/update-data.yml`) runs it twice a week and commits only when Migri has published new numbers.
+```
+statistics.migri.fi ──► fetch_migri.py ──► data/processed/*.parquet ──► analysis.py ──► docs/data/insights.json ──► website
+                                                                    └─► notebooks/analysis.ipynb
+```
+
+- `scripts/fetch_migri.py` finds the service's current data file (its name changes on every update), downloads it, flattens the tree into long format and adds English labels.
+- `scripts/analysis.py` computes the four analyses into `docs/data/insights.json`.
+- `docs/index.html` is the website (GitHub Pages, `docs/` folder). It draws the charts and writes the findings from that JSON.
+- `scripts/build_notebook.py` regenerates and runs the notebook.
+- A GitHub Action (`.github/workflows/update-data.yml`) runs twice a week. When Migri has published new numbers, it commits the data and rebuilds the website data.
 
 ```bash
 pip install -r requirements.txt
-python scripts/fetch_migri.py
+python scripts/fetch_migri.py      # download + process
+python scripts/analysis.py         # website data
+python scripts/build_notebook.py   # notebook (pip install -r requirements-notebook.txt)
 ```
 
 ## Data layout
 
 ```
+docs/
+  index.html               # website
+  data/insights.json       # analysis results the website reads
+notebooks/analysis.ipynb
 data/
   processed/
     applications/<year>.parquet

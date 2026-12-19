@@ -1,0 +1,2763 @@
+{
+ "generated_at_utc": "2026-12-19T03:05:36+00:00",
+ "latest_month": "2026-11",
+ "first_month": "2015-01",
+ "last12": [
+  "2025-12",
+  "2026-11"
+ ],
+ "full_years": [
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "policy_events": [
+  {
+   "date": "2024-10-01",
+   "area": "Citizenship",
+   "label": "Citizenship: residence requirement 5 → 8 years",
+   "source": "https://migri.fi/en/-/longer-period-of-residence-required-for-citizenship-as-of-1-october-2024"
+  },
+  {
+   "date": "2025-01-01",
+   "area": "Work",
+   "label": "Work: new minimum income for employed-person permits; TE Office permit work moves to Migri",
+   "source": "https://migri.fi/press-releases"
+  },
+  {
+   "date": "2025-06-11",
+   "area": "Work",
+   "label": "Work: 3/6-month unemployment rule",
+   "source": "https://migri.fi/en/-/changes-to-work-based-residence-permits-protection-period-for-unemployment-and-new-notification-obligation-for-employers"
+  },
+  {
+   "date": "2025-06-16",
+   "area": "Family",
+   "label": "Family: stricter family reunification rules",
+   "source": "https://migri.fi/en/-/legislative-amendments-and-new-requirements-for-family-reunification"
+  },
+  {
+   "date": "2026-01-08",
+   "area": "Permanent",
+   "label": "Permanent permit: 4 → 6 years, language and work-history requirements",
+   "source": "https://migri.fi/en/-/aliens-act-s-provisions-on-permanent-residence-permit-amended-as-of-8-january-2026"
+  },
+  {
+   "date": "2026-06-12",
+   "area": "Asylum",
+   "label": "Asylum: EU Pact on Migration and Asylum applies",
+   "source": "https://migri.fi/en/-/applying-for-international-protection-and-the-processing-of-the-applications-changes-as-of-12-june"
+  },
+  {
+   "date": "2026-12-08",
+   "area": "Studies",
+   "label": "Studies: permit can be withdrawn if student receives social assistance",
+   "source": "https://www.kela.fi/news/foreign-students-your-residence-permit-may-be-withdrawn-if-you-get-social-assistance"
+  }
+ ],
+ "headline": {
+  "applications_12m": 173367,
+  "applications_prev_12m": 179172,
+  "applications_change": -0.0324,
+  "decisions_12m": 169193,
+  "approval_12m": 0.8783
+ },
+ "approval_by_grounds_year": [
+  {
+   "year": 2015,
+   "grounds": "Family",
+   "positive": 8039,
+   "negative": 1959,
+   "decisions": 9998,
+   "approval": 0.8041
+  },
+  {
+   "year": 2015,
+   "grounds": "Studies",
+   "positive": 5868,
+   "negative": 482,
+   "decisions": 6350,
+   "approval": 0.9241
+  },
+  {
+   "year": 2015,
+   "grounds": "Work",
+   "positive": 5436,
+   "negative": 885,
+   "decisions": 6321,
+   "approval": 0.86
+  },
+  {
+   "year": 2016,
+   "grounds": "Family",
+   "positive": 8171,
+   "negative": 1375,
+   "decisions": 9546,
+   "approval": 0.856
+  },
+  {
+   "year": 2016,
+   "grounds": "Studies",
+   "positive": 6348,
+   "negative": 615,
+   "decisions": 6963,
+   "approval": 0.9117
+  },
+  {
+   "year": 2016,
+   "grounds": "Work",
+   "positive": 5770,
+   "negative": 1192,
+   "decisions": 6962,
+   "approval": 0.8288
+  },
+  {
+   "year": 2017,
+   "grounds": "Family",
+   "positive": 9089,
+   "negative": 1883,
+   "decisions": 10972,
+   "approval": 0.8284
+  },
+  {
+   "year": 2017,
+   "grounds": "Studies",
+   "positive": 5194,
+   "negative": 573,
+   "decisions": 5767,
+   "approval": 0.9006
+  },
+  {
+   "year": 2017,
+   "grounds": "Work",
+   "positive": 6751,
+   "negative": 1140,
+   "decisions": 7891,
+   "approval": 0.8555
+  },
+  {
+   "year": 2018,
+   "grounds": "Family",
+   "positive": 9009,
+   "negative": 2296,
+   "decisions": 11305,
+   "approval": 0.7969
+  },
+  {
+   "year": 2018,
+   "grounds": "Studies",
+   "positive": 5202,
+   "negative": 649,
+   "decisions": 5851,
+   "approval": 0.8891
+  },
+  {
+   "year": 2018,
+   "grounds": "Work",
+   "positive": 7687,
+   "negative": 1760,
+   "decisions": 9447,
+   "approval": 0.8137
+  },
+  {
+   "year": 2019,
+   "grounds": "Family",
+   "positive": 10251,
+   "negative": 2760,
+   "decisions": 13011,
+   "approval": 0.7879
+  },
+  {
+   "year": 2019,
+   "grounds": "Studies",
+   "positive": 5246,
+   "negative": 825,
+   "decisions": 6071,
+   "approval": 0.8641
+  },
+  {
+   "year": 2019,
+   "grounds": "Work",
+   "positive": 9461,
+   "negative": 3076,
+   "decisions": 12537,
+   "approval": 0.7546
+  },
+  {
+   "year": 2020,
+   "grounds": "Family",
+   "positive": 8592,
+   "negative": 1794,
+   "decisions": 10559,
+   "approval": 0.8273
+  },
+  {
+   "year": 2020,
+   "grounds": "Studies",
+   "positive": 3225,
+   "negative": 464,
+   "decisions": 3773,
+   "approval": 0.8742
+  },
+  {
+   "year": 2020,
+   "grounds": "Work",
+   "positive": 8508,
+   "negative": 2026,
+   "decisions": 10737,
+   "approval": 0.8077
+  },
+  {
+   "year": 2021,
+   "grounds": "Family",
+   "positive": 9821,
+   "negative": 1146,
+   "decisions": 11281,
+   "approval": 0.8955
+  },
+  {
+   "year": 2021,
+   "grounds": "Studies",
+   "positive": 5837,
+   "negative": 394,
+   "decisions": 6323,
+   "approval": 0.9368
+  },
+  {
+   "year": 2021,
+   "grounds": "Work",
+   "positive": 11428,
+   "negative": 1903,
+   "decisions": 13775,
+   "approval": 0.8573
+  },
+  {
+   "year": 2022,
+   "grounds": "Family",
+   "positive": 15540,
+   "negative": 1237,
+   "decisions": 17560,
+   "approval": 0.9263
+  },
+  {
+   "year": 2022,
+   "grounds": "Studies",
+   "positive": 8480,
+   "negative": 437,
+   "decisions": 9294,
+   "approval": 0.951
+  },
+  {
+   "year": 2022,
+   "grounds": "Work",
+   "positive": 16178,
+   "negative": 2880,
+   "decisions": 20047,
+   "approval": 0.8489
+  },
+  {
+   "year": 2023,
+   "grounds": "Family",
+   "positive": 20378,
+   "negative": 1364,
+   "decisions": 21969,
+   "approval": 0.9373
+  },
+  {
+   "year": 2023,
+   "grounds": "Studies",
+   "positive": 12918,
+   "negative": 487,
+   "decisions": 13565,
+   "approval": 0.9637
+  },
+  {
+   "year": 2023,
+   "grounds": "Work",
+   "positive": 15094,
+   "negative": 3407,
+   "decisions": 18815,
+   "approval": 0.8158
+  },
+  {
+   "year": 2024,
+   "grounds": "Family",
+   "positive": 18115,
+   "negative": 1636,
+   "decisions": 19982,
+   "approval": 0.9172
+  },
+  {
+   "year": 2024,
+   "grounds": "Studies",
+   "positive": 12286,
+   "negative": 563,
+   "decisions": 12922,
+   "approval": 0.9562
+  },
+  {
+   "year": 2024,
+   "grounds": "Work",
+   "positive": 11083,
+   "negative": 3506,
+   "decisions": 14948,
+   "approval": 0.7597
+  },
+  {
+   "year": 2025,
+   "grounds": "Family",
+   "positive": 19971,
+   "negative": 2164,
+   "decisions": 22438,
+   "approval": 0.9022
+  },
+  {
+   "year": 2025,
+   "grounds": "Studies",
+   "positive": 10572,
+   "negative": 1010,
+   "decisions": 11920,
+   "approval": 0.9128
+  },
+  {
+   "year": 2025,
+   "grounds": "Work",
+   "positive": 8349,
+   "negative": 3157,
+   "decisions": 11784,
+   "approval": 0.7256
+  },
+  {
+   "year": 2026,
+   "grounds": "Family",
+   "positive": 13518,
+   "negative": 2768,
+   "decisions": 16579,
+   "approval": 0.83
+  },
+  {
+   "year": 2026,
+   "grounds": "Studies",
+   "positive": 9227,
+   "negative": 1576,
+   "decisions": 11398,
+   "approval": 0.8541
+  },
+  {
+   "year": 2026,
+   "grounds": "Work",
+   "positive": 8668,
+   "negative": 2867,
+   "decisions": 11660,
+   "approval": 0.7515
+  }
+ ],
+ "approval_by_country_12m": [
+  {
+   "country": "Iraq",
+   "positive": 438.0,
+   "negative": 249.0,
+   "decisions": 696,
+   "approval": 0.6376
+  },
+  {
+   "country": "Afghanistan",
+   "positive": 572.0,
+   "negative": 280.0,
+   "decisions": 865,
+   "approval": 0.6714
+  },
+  {
+   "country": "Viet Nam",
+   "positive": 1822.0,
+   "negative": 709.0,
+   "decisions": 2574,
+   "approval": 0.7199
+  },
+  {
+   "country": "Thailand",
+   "positive": 796.0,
+   "negative": 308.0,
+   "decisions": 1113,
+   "approval": 0.721
+  },
+  {
+   "country": "Syrian Arab Republic",
+   "positive": 283.0,
+   "negative": 109.0,
+   "decisions": 398,
+   "approval": 0.7219
+  },
+  {
+   "country": "Nepal",
+   "positive": 1460.0,
+   "negative": 521.0,
+   "decisions": 2122,
+   "approval": 0.737
+  },
+  {
+   "country": "Bangladesh",
+   "positive": 3211.0,
+   "negative": 1097.0,
+   "decisions": 4387,
+   "approval": 0.7454
+  },
+  {
+   "country": "Myanmar",
+   "positive": 435.0,
+   "negative": 147.0,
+   "decisions": 614,
+   "approval": 0.7474
+  },
+  {
+   "country": "Somalia",
+   "positive": 793.0,
+   "negative": 264.0,
+   "decisions": 1064,
+   "approval": 0.7502
+  },
+  {
+   "country": "Sri Lanka",
+   "positive": 1626.0,
+   "negative": 454.0,
+   "decisions": 2130,
+   "approval": 0.7817
+  },
+  {
+   "country": "Nigeria",
+   "positive": 897.0,
+   "negative": 234.0,
+   "decisions": 1155,
+   "approval": 0.7931
+  },
+  {
+   "country": "Kosovo",
+   "positive": 369.0,
+   "negative": 87.0,
+   "decisions": 458,
+   "approval": 0.8092
+  },
+  {
+   "country": "India",
+   "positive": 3496.0,
+   "negative": 808.0,
+   "decisions": 4475,
+   "approval": 0.8123
+  },
+  {
+   "country": "Uzbekistan",
+   "positive": 478.0,
+   "negative": 110.0,
+   "decisions": 588,
+   "approval": 0.8129
+  },
+  {
+   "country": "Turkey",
+   "positive": 1044.0,
+   "negative": 215.0,
+   "decisions": 1280,
+   "approval": 0.8292
+  },
+  {
+   "country": "Pakistan",
+   "positive": 1655.0,
+   "negative": 307.0,
+   "decisions": 2207,
+   "approval": 0.8435
+  },
+  {
+   "country": "Kenya",
+   "positive": 284.0,
+   "negative": 52.0,
+   "decisions": 343,
+   "approval": 0.8452
+  },
+  {
+   "country": "Russian Federation",
+   "positive": 848.0,
+   "negative": 148.0,
+   "decisions": 1019,
+   "approval": 0.8514
+  },
+  {
+   "country": "Iran, Islamic Republic of",
+   "positive": 1192.0,
+   "negative": 158.0,
+   "decisions": 1365,
+   "approval": 0.883
+  },
+  {
+   "country": "Philippines",
+   "positive": 2540.0,
+   "negative": 289.0,
+   "decisions": 2850,
+   "approval": 0.8978
+  },
+  {
+   "country": "China",
+   "positive": 2360.0,
+   "negative": 249.0,
+   "decisions": 2650,
+   "approval": 0.9046
+  },
+  {
+   "country": "United Kingdom",
+   "positive": 822.0,
+   "negative": 68.0,
+   "decisions": 906,
+   "approval": 0.9236
+  },
+  {
+   "country": "United States",
+   "positive": 1074.0,
+   "negative": 68.0,
+   "decisions": 1166,
+   "approval": 0.9405
+  },
+  {
+   "country": "Canada",
+   "positive": 353.0,
+   "negative": 14.0,
+   "decisions": 373,
+   "approval": 0.9619
+  },
+  {
+   "country": "Japan",
+   "positive": 602.0,
+   "negative": 5.0,
+   "decisions": 611,
+   "approval": 0.9918
+  }
+ ],
+ "work_approval_by_country": [
+  {
+   "country": "India",
+   "decisions": 1581,
+   "approval": 0.8153,
+   "approval_prev": 0.7102
+  },
+  {
+   "country": "Philippines",
+   "decisions": 1291,
+   "approval": 0.8892,
+   "approval_prev": 0.8448
+  },
+  {
+   "country": "China",
+   "decisions": 1262,
+   "approval": 0.8614,
+   "approval_prev": 0.8717
+  },
+  {
+   "country": "Viet Nam",
+   "decisions": 1129,
+   "approval": 0.4928,
+   "approval_prev": 0.6738
+  },
+  {
+   "country": "Thailand",
+   "decisions": 776,
+   "approval": 0.6342,
+   "approval_prev": 0.729
+  },
+  {
+   "country": "United Kingdom",
+   "decisions": 670,
+   "approval": 0.9094,
+   "approval_prev": 0.9149
+  },
+  {
+   "country": "Bangladesh",
+   "decisions": 578,
+   "approval": 0.4553,
+   "approval_prev": 0.659
+  },
+  {
+   "country": "United States",
+   "decisions": 436,
+   "approval": 0.9413,
+   "approval_prev": 0.8527
+  },
+  {
+   "country": "Turkey",
+   "decisions": 399,
+   "approval": 0.7,
+   "approval_prev": 0.6463
+  },
+  {
+   "country": "Russian Federation",
+   "decisions": 343,
+   "approval": 0.7893,
+   "approval_prev": 0.7339
+  },
+  {
+   "country": "Uzbekistan",
+   "decisions": 232,
+   "approval": 0.625,
+   "approval_prev": 0.5514
+  },
+  {
+   "country": "Kazakstan",
+   "decisions": 229,
+   "approval": 0.6535,
+   "approval_prev": 0.7006
+  }
+ ],
+ "first_permit_apps_monthly": [
+  {
+   "month": "2015-01",
+   "Family": 711,
+   "Studies": 96,
+   "Work": 612
+  },
+  {
+   "month": "2015-02",
+   "Family": 775,
+   "Studies": 50,
+   "Work": 556
+  },
+  {
+   "month": "2015-03",
+   "Family": 768,
+   "Studies": 37,
+   "Work": 729
+  },
+  {
+   "month": "2015-04",
+   "Family": 714,
+   "Studies": 73,
+   "Work": 544
+  },
+  {
+   "month": "2015-05",
+   "Family": 770,
+   "Studies": 506,
+   "Work": 595
+  },
+  {
+   "month": "2015-06",
+   "Family": 823,
+   "Studies": 1519,
+   "Work": 531
+  },
+  {
+   "month": "2015-07",
+   "Family": 806,
+   "Studies": 2012,
+   "Work": 550
+  },
+  {
+   "month": "2015-08",
+   "Family": 811,
+   "Studies": 602,
+   "Work": 483
+  },
+  {
+   "month": "2015-09",
+   "Family": 917,
+   "Studies": 141,
+   "Work": 480
+  },
+  {
+   "month": "2015-10",
+   "Family": 835,
+   "Studies": 215,
+   "Work": 402
+  },
+  {
+   "month": "2015-11",
+   "Family": 799,
+   "Studies": 653,
+   "Work": 496
+  },
+  {
+   "month": "2015-12",
+   "Family": 740,
+   "Studies": 391,
+   "Work": 440
+  },
+  {
+   "month": "2016-01",
+   "Family": 726,
+   "Studies": 79,
+   "Work": 643
+  },
+  {
+   "month": "2016-02",
+   "Family": 750,
+   "Studies": 62,
+   "Work": 607
+  },
+  {
+   "month": "2016-03",
+   "Family": 760,
+   "Studies": 74,
+   "Work": 688
+  },
+  {
+   "month": "2016-04",
+   "Family": 735,
+   "Studies": 113,
+   "Work": 515
+  },
+  {
+   "month": "2016-05",
+   "Family": 843,
+   "Studies": 697,
+   "Work": 620
+  },
+  {
+   "month": "2016-06",
+   "Family": 1144,
+   "Studies": 2054,
+   "Work": 450
+  },
+  {
+   "month": "2016-07",
+   "Family": 831,
+   "Studies": 1842,
+   "Work": 596
+  },
+  {
+   "month": "2016-08",
+   "Family": 1012,
+   "Studies": 526,
+   "Work": 578
+  },
+  {
+   "month": "2016-09",
+   "Family": 984,
+   "Studies": 213,
+   "Work": 704
+  },
+  {
+   "month": "2016-10",
+   "Family": 1045,
+   "Studies": 190,
+   "Work": 583
+  },
+  {
+   "month": "2016-11",
+   "Family": 990,
+   "Studies": 704,
+   "Work": 779
+  },
+  {
+   "month": "2016-12",
+   "Family": 758,
+   "Studies": 607,
+   "Work": 681
+  },
+  {
+   "month": "2017-01",
+   "Family": 869,
+   "Studies": 180,
+   "Work": 651
+  },
+  {
+   "month": "2017-02",
+   "Family": 854,
+   "Studies": 85,
+   "Work": 762
+  },
+  {
+   "month": "2017-03",
+   "Family": 1087,
+   "Studies": 77,
+   "Work": 927
+  },
+  {
+   "month": "2017-04",
+   "Family": 1140,
+   "Studies": 248,
+   "Work": 612
+  },
+  {
+   "month": "2017-05",
+   "Family": 1023,
+   "Studies": 469,
+   "Work": 721
+  },
+  {
+   "month": "2017-06",
+   "Family": 869,
+   "Studies": 1243,
+   "Work": 706
+  },
+  {
+   "month": "2017-07",
+   "Family": 996,
+   "Studies": 1390,
+   "Work": 807
+  },
+  {
+   "month": "2017-08",
+   "Family": 992,
+   "Studies": 483,
+   "Work": 675
+  },
+  {
+   "month": "2017-09",
+   "Family": 1042,
+   "Studies": 178,
+   "Work": 643
+  },
+  {
+   "month": "2017-10",
+   "Family": 1100,
+   "Studies": 168,
+   "Work": 691
+  },
+  {
+   "month": "2017-11",
+   "Family": 923,
+   "Studies": 673,
+   "Work": 809
+  },
+  {
+   "month": "2017-12",
+   "Family": 724,
+   "Studies": 452,
+   "Work": 646
+  },
+  {
+   "month": "2018-01",
+   "Family": 879,
+   "Studies": 138,
+   "Work": 868
+  },
+  {
+   "month": "2018-02",
+   "Family": 831,
+   "Studies": 99,
+   "Work": 1005
+  },
+  {
+   "month": "2018-03",
+   "Family": 921,
+   "Studies": 90,
+   "Work": 1024
+  },
+  {
+   "month": "2018-04",
+   "Family": 972,
+   "Studies": 242,
+   "Work": 932
+  },
+  {
+   "month": "2018-05",
+   "Family": 998,
+   "Studies": 552,
+   "Work": 898
+  },
+  {
+   "month": "2018-06",
+   "Family": 855,
+   "Studies": 1450,
+   "Work": 747
+  },
+  {
+   "month": "2018-07",
+   "Family": 939,
+   "Studies": 1619,
+   "Work": 764
+  },
+  {
+   "month": "2018-08",
+   "Family": 982,
+   "Studies": 571,
+   "Work": 855
+  },
+  {
+   "month": "2018-09",
+   "Family": 953,
+   "Studies": 246,
+   "Work": 780
+  },
+  {
+   "month": "2018-10",
+   "Family": 1062,
+   "Studies": 133,
+   "Work": 986
+  },
+  {
+   "month": "2018-11",
+   "Family": 956,
+   "Studies": 709,
+   "Work": 1075
+  },
+  {
+   "month": "2018-12",
+   "Family": 688,
+   "Studies": 432,
+   "Work": 871
+  },
+  {
+   "month": "2019-01",
+   "Family": 939,
+   "Studies": 162,
+   "Work": 991
+  },
+  {
+   "month": "2019-02",
+   "Family": 894,
+   "Studies": 75,
+   "Work": 1009
+  },
+  {
+   "month": "2019-03",
+   "Family": 925,
+   "Studies": 62,
+   "Work": 1165
+  },
+  {
+   "month": "2019-04",
+   "Family": 910,
+   "Studies": 165,
+   "Work": 1034
+  },
+  {
+   "month": "2019-05",
+   "Family": 1009,
+   "Studies": 697,
+   "Work": 1112
+  },
+  {
+   "month": "2019-06",
+   "Family": 846,
+   "Studies": 1565,
+   "Work": 889
+  },
+  {
+   "month": "2019-07",
+   "Family": 1090,
+   "Studies": 1645,
+   "Work": 1066
+  },
+  {
+   "month": "2019-08",
+   "Family": 1049,
+   "Studies": 520,
+   "Work": 1103
+  },
+  {
+   "month": "2019-09",
+   "Family": 1103,
+   "Studies": 179,
+   "Work": 966
+  },
+  {
+   "month": "2019-10",
+   "Family": 1078,
+   "Studies": 270,
+   "Work": 1093
+  },
+  {
+   "month": "2019-11",
+   "Family": 983,
+   "Studies": 707,
+   "Work": 1103
+  },
+  {
+   "month": "2019-12",
+   "Family": 927,
+   "Studies": 446,
+   "Work": 1156
+  },
+  {
+   "month": "2020-01",
+   "Family": 1005,
+   "Studies": 117,
+   "Work": 1261
+  },
+  {
+   "month": "2020-02",
+   "Family": 1064,
+   "Studies": 93,
+   "Work": 1260
+  },
+  {
+   "month": "2020-03",
+   "Family": 711,
+   "Studies": 95,
+   "Work": 935
+  },
+  {
+   "month": "2020-04",
+   "Family": 282,
+   "Studies": 31,
+   "Work": 247
+  },
+  {
+   "month": "2020-05",
+   "Family": 233,
+   "Studies": 17,
+   "Work": 270
+  },
+  {
+   "month": "2020-06",
+   "Family": 400,
+   "Studies": 189,
+   "Work": 337
+  },
+  {
+   "month": "2020-07",
+   "Family": 659,
+   "Studies": 838,
+   "Work": 616
+  },
+  {
+   "month": "2020-08",
+   "Family": 602,
+   "Studies": 376,
+   "Work": 662
+  },
+  {
+   "month": "2020-09",
+   "Family": 749,
+   "Studies": 289,
+   "Work": 810
+  },
+  {
+   "month": "2020-10",
+   "Family": 850,
+   "Studies": 458,
+   "Work": 769
+  },
+  {
+   "month": "2020-11",
+   "Family": 903,
+   "Studies": 454,
+   "Work": 829
+  },
+  {
+   "month": "2020-12",
+   "Family": 911,
+   "Studies": 342,
+   "Work": 775
+  },
+  {
+   "month": "2021-01",
+   "Family": 1007,
+   "Studies": 224,
+   "Work": 783
+  },
+  {
+   "month": "2021-02",
+   "Family": 997,
+   "Studies": 137,
+   "Work": 1063
+  },
+  {
+   "month": "2021-03",
+   "Family": 1168,
+   "Studies": 159,
+   "Work": 1085
+  },
+  {
+   "month": "2021-04",
+   "Family": 990,
+   "Studies": 324,
+   "Work": 759
+  },
+  {
+   "month": "2021-05",
+   "Family": 876,
+   "Studies": 635,
+   "Work": 838
+  },
+  {
+   "month": "2021-06",
+   "Family": 988,
+   "Studies": 1103,
+   "Work": 1233
+  },
+  {
+   "month": "2021-07",
+   "Family": 1152,
+   "Studies": 1030,
+   "Work": 1263
+  },
+  {
+   "month": "2021-08",
+   "Family": 1105,
+   "Studies": 621,
+   "Work": 1267
+  },
+  {
+   "month": "2021-09",
+   "Family": 1301,
+   "Studies": 520,
+   "Work": 1583
+  },
+  {
+   "month": "2021-10",
+   "Family": 1288,
+   "Studies": 396,
+   "Work": 1549
+  },
+  {
+   "month": "2021-11",
+   "Family": 1379,
+   "Studies": 938,
+   "Work": 1685
+  },
+  {
+   "month": "2021-12",
+   "Family": 1513,
+   "Studies": 624,
+   "Work": 1904
+  },
+  {
+   "month": "2022-01",
+   "Family": 1193,
+   "Studies": 243,
+   "Work": 1654
+  },
+  {
+   "month": "2022-02",
+   "Family": 1188,
+   "Studies": 272,
+   "Work": 1908
+  },
+  {
+   "month": "2022-03",
+   "Family": 1647,
+   "Studies": 320,
+   "Work": 1884
+  },
+  {
+   "month": "2022-04",
+   "Family": 1405,
+   "Studies": 341,
+   "Work": 1477
+  },
+  {
+   "month": "2022-05",
+   "Family": 1499,
+   "Studies": 1105,
+   "Work": 1629
+  },
+  {
+   "month": "2022-06",
+   "Family": 1893,
+   "Studies": 1891,
+   "Work": 2001
+  },
+  {
+   "month": "2022-07",
+   "Family": 2041,
+   "Studies": 1771,
+   "Work": 2158
+  },
+  {
+   "month": "2022-08",
+   "Family": 2034,
+   "Studies": 1324,
+   "Work": 2086
+  },
+  {
+   "month": "2022-09",
+   "Family": 1535,
+   "Studies": 646,
+   "Work": 1685
+  },
+  {
+   "month": "2022-10",
+   "Family": 1590,
+   "Studies": 481,
+   "Work": 1762
+  },
+  {
+   "month": "2022-11",
+   "Family": 1698,
+   "Studies": 913,
+   "Work": 1717
+  },
+  {
+   "month": "2022-12",
+   "Family": 1504,
+   "Studies": 613,
+   "Work": 1293
+  },
+  {
+   "month": "2023-01",
+   "Family": 1398,
+   "Studies": 342,
+   "Work": 1414
+  },
+  {
+   "month": "2023-02",
+   "Family": 1488,
+   "Studies": 362,
+   "Work": 1642
+  },
+  {
+   "month": "2023-03",
+   "Family": 1763,
+   "Studies": 503,
+   "Work": 1664
+  },
+  {
+   "month": "2023-04",
+   "Family": 1600,
+   "Studies": 956,
+   "Work": 1316
+  },
+  {
+   "month": "2023-05",
+   "Family": 2127,
+   "Studies": 2172,
+   "Work": 1379
+  },
+  {
+   "month": "2023-06",
+   "Family": 2186,
+   "Studies": 2415,
+   "Work": 1433
+  },
+  {
+   "month": "2023-07",
+   "Family": 2308,
+   "Studies": 2039,
+   "Work": 1444
+  },
+  {
+   "month": "2023-08",
+   "Family": 2165,
+   "Studies": 1229,
+   "Work": 1593
+  },
+  {
+   "month": "2023-09",
+   "Family": 1803,
+   "Studies": 802,
+   "Work": 1422
+  },
+  {
+   "month": "2023-10",
+   "Family": 1650,
+   "Studies": 627,
+   "Work": 1560
+  },
+  {
+   "month": "2023-11",
+   "Family": 1814,
+   "Studies": 925,
+   "Work": 1330
+  },
+  {
+   "month": "2023-12",
+   "Family": 1561,
+   "Studies": 556,
+   "Work": 995
+  },
+  {
+   "month": "2024-01",
+   "Family": 1578,
+   "Studies": 414,
+   "Work": 1419
+  },
+  {
+   "month": "2024-02",
+   "Family": 1656,
+   "Studies": 476,
+   "Work": 1355
+  },
+  {
+   "month": "2024-03",
+   "Family": 1774,
+   "Studies": 548,
+   "Work": 1417
+  },
+  {
+   "month": "2024-04",
+   "Family": 1890,
+   "Studies": 1062,
+   "Work": 1394
+  },
+  {
+   "month": "2024-05",
+   "Family": 2207,
+   "Studies": 2094,
+   "Work": 1406
+  },
+  {
+   "month": "2024-06",
+   "Family": 1987,
+   "Studies": 2334,
+   "Work": 2140
+  },
+  {
+   "month": "2024-07",
+   "Family": 2172,
+   "Studies": 2388,
+   "Work": 1195
+  },
+  {
+   "month": "2024-08",
+   "Family": 2029,
+   "Studies": 1447,
+   "Work": 1205
+  },
+  {
+   "month": "2024-09",
+   "Family": 2127,
+   "Studies": 1022,
+   "Work": 1025
+  },
+  {
+   "month": "2024-10",
+   "Family": 2648,
+   "Studies": 693,
+   "Work": 974
+  },
+  {
+   "month": "2024-11",
+   "Family": 2127,
+   "Studies": 977,
+   "Work": 824
+  },
+  {
+   "month": "2024-12",
+   "Family": 1914,
+   "Studies": 752,
+   "Work": 747
+  },
+  {
+   "month": "2025-01",
+   "Family": 2143,
+   "Studies": 781,
+   "Work": 856
+  },
+  {
+   "month": "2025-02",
+   "Family": 2051,
+   "Studies": 474,
+   "Work": 1165
+  },
+  {
+   "month": "2025-03",
+   "Family": 1803,
+   "Studies": 495,
+   "Work": 1327
+  },
+  {
+   "month": "2025-04",
+   "Family": 1646,
+   "Studies": 921,
+   "Work": 1047
+  },
+  {
+   "month": "2025-05",
+   "Family": 1898,
+   "Studies": 2038,
+   "Work": 966
+  },
+  {
+   "month": "2025-06",
+   "Family": 2287,
+   "Studies": 2663,
+   "Work": 793
+  },
+  {
+   "month": "2025-07",
+   "Family": 2539,
+   "Studies": 2319,
+   "Work": 983
+  },
+  {
+   "month": "2025-08",
+   "Family": 2631,
+   "Studies": 1097,
+   "Work": 851
+  },
+  {
+   "month": "2025-09",
+   "Family": 1960,
+   "Studies": 437,
+   "Work": 886
+  },
+  {
+   "month": "2025-10",
+   "Family": 1786,
+   "Studies": 629,
+   "Work": 778
+  },
+  {
+   "month": "2025-11",
+   "Family": 1852,
+   "Studies": 984,
+   "Work": 881
+  },
+  {
+   "month": "2025-12",
+   "Family": 1574,
+   "Studies": 746,
+   "Work": 856
+  },
+  {
+   "month": "2026-01",
+   "Family": 1637,
+   "Studies": 528,
+   "Work": 1006
+  },
+  {
+   "month": "2026-02",
+   "Family": 1515,
+   "Studies": 455,
+   "Work": 1374
+  },
+  {
+   "month": "2026-03",
+   "Family": 1315,
+   "Studies": 426,
+   "Work": 1322
+  },
+  {
+   "month": "2026-04",
+   "Family": 1475,
+   "Studies": 753,
+   "Work": 1512
+  },
+  {
+   "month": "2026-05",
+   "Family": 1315,
+   "Studies": 1369,
+   "Work": 961
+  },
+  {
+   "month": "2026-06",
+   "Family": 1171,
+   "Studies": 1745,
+   "Work": 1064
+  },
+  {
+   "month": "2026-07",
+   "Family": 1325,
+   "Studies": 1350,
+   "Work": 1027
+  },
+  {
+   "month": "2026-08",
+   "Family": 1528,
+   "Studies": 475,
+   "Work": 926
+  },
+  {
+   "month": "2026-09",
+   "Family": 1570,
+   "Studies": 570,
+   "Work": 856
+  },
+  {
+   "month": "2026-10",
+   "Family": 1547,
+   "Studies": 732,
+   "Work": 835
+  },
+  {
+   "month": "2026-11",
+   "Family": 1452,
+   "Studies": 1060,
+   "Work": 806
+  }
+ ],
+ "first_permit_apps_ytd": {
+  "months": "Jan–Nov",
+  "rows": [
+   {
+    "year": 2015,
+    "Family": 8729,
+    "Studies": 5904,
+    "Work": 5978
+   },
+   {
+    "year": 2016,
+    "Family": 9820,
+    "Studies": 6554,
+    "Work": 6763
+   },
+   {
+    "year": 2017,
+    "Family": 10895,
+    "Studies": 5194,
+    "Work": 8004
+   },
+   {
+    "year": 2018,
+    "Family": 10348,
+    "Studies": 5849,
+    "Work": 9934
+   },
+   {
+    "year": 2019,
+    "Family": 10826,
+    "Studies": 6047,
+    "Work": 11531
+   },
+   {
+    "year": 2020,
+    "Family": 7458,
+    "Studies": 2957,
+    "Work": 7996
+   },
+   {
+    "year": 2021,
+    "Family": 12251,
+    "Studies": 6087,
+    "Work": 13108
+   },
+   {
+    "year": 2022,
+    "Family": 17723,
+    "Studies": 9307,
+    "Work": 19961
+   },
+   {
+    "year": 2023,
+    "Family": 20302,
+    "Studies": 12372,
+    "Work": 16197
+   },
+   {
+    "year": 2024,
+    "Family": 22195,
+    "Studies": 13455,
+    "Work": 14354
+   },
+   {
+    "year": 2025,
+    "Family": 22596,
+    "Studies": 12838,
+    "Work": 10533
+   },
+   {
+    "year": 2026,
+    "Family": 15850,
+    "Studies": 9463,
+    "Work": 11689
+   }
+  ]
+ },
+ "top_countries_12m": [
+  {
+   "country": "India",
+   "applications": 3970
+  },
+  {
+   "country": "Bangladesh",
+   "applications": 3480
+  },
+  {
+   "country": "Philippines",
+   "applications": 3004
+  },
+  {
+   "country": "China",
+   "applications": 2542
+  },
+  {
+   "country": "Viet Nam",
+   "applications": 2507
+  },
+  {
+   "country": "Nepal",
+   "applications": 1963
+  },
+  {
+   "country": "Pakistan",
+   "applications": 1459
+  },
+  {
+   "country": "Somalia",
+   "applications": 1378
+  },
+  {
+   "country": "Iran, Islamic Republic of",
+   "applications": 1368
+  },
+  {
+   "country": "Sri Lanka",
+   "applications": 1288
+  }
+ ],
+ "country_trend_yearly": [
+  {
+   "year": 2015,
+   "Bangladesh": 373,
+   "China": 1791,
+   "India": 1670,
+   "Nepal": 595,
+   "Philippines": 613,
+   "Russian Federation": 3320,
+   "Viet Nam": 1196
+  },
+  {
+   "year": 2016,
+   "Bangladesh": 511,
+   "China": 1948,
+   "India": 1743,
+   "Nepal": 647,
+   "Philippines": 581,
+   "Russian Federation": 3726,
+   "Viet Nam": 1511
+  },
+  {
+   "year": 2017,
+   "Bangladesh": 452,
+   "China": 2022,
+   "India": 1971,
+   "Nepal": 552,
+   "Philippines": 582,
+   "Russian Federation": 2803,
+   "Viet Nam": 882
+  },
+  {
+   "year": 2018,
+   "Bangladesh": 686,
+   "China": 2120,
+   "India": 2326,
+   "Nepal": 620,
+   "Philippines": 864,
+   "Russian Federation": 3265,
+   "Viet Nam": 1185
+  },
+  {
+   "year": 2019,
+   "Bangladesh": 747,
+   "China": 2296,
+   "India": 3110,
+   "Nepal": 574,
+   "Philippines": 1149,
+   "Russian Federation": 3814,
+   "Viet Nam": 1460
+  },
+  {
+   "year": 2020,
+   "Bangladesh": 181,
+   "China": 1388,
+   "India": 1039,
+   "Nepal": 247,
+   "Philippines": 447,
+   "Russian Federation": 3402,
+   "Viet Nam": 801
+  },
+  {
+   "year": 2021,
+   "Bangladesh": 812,
+   "China": 1735,
+   "India": 2832,
+   "Nepal": 693,
+   "Philippines": 1758,
+   "Russian Federation": 4345,
+   "Viet Nam": 857
+  },
+  {
+   "year": 2022,
+   "Bangladesh": 1841,
+   "China": 2104,
+   "India": 4242,
+   "Nepal": 1293,
+   "Philippines": 3836,
+   "Russian Federation": 7898,
+   "Viet Nam": 1705
+  },
+  {
+   "year": 2023,
+   "Bangladesh": 2972,
+   "China": 3120,
+   "India": 4233,
+   "Nepal": 1754,
+   "Philippines": 4550,
+   "Russian Federation": 4625,
+   "Viet Nam": 2052
+  },
+  {
+   "year": 2024,
+   "Bangladesh": 3444,
+   "China": 3020,
+   "India": 4505,
+   "Nepal": 3230,
+   "Philippines": 4312,
+   "Russian Federation": 2319,
+   "Viet Nam": 2682
+  },
+  {
+   "year": 2025,
+   "Bangladesh": 4154,
+   "China": 2749,
+   "India": 4433,
+   "Nepal": 3468,
+   "Philippines": 3549,
+   "Russian Federation": 1193,
+   "Viet Nam": 2725
+  }
+ ],
+ "grounds_mix_top_countries": [
+  {
+   "country": "India",
+   "Work": 1566,
+   "Studies": 1030,
+   "Family": 1358,
+   "Other": 16
+  },
+  {
+   "country": "Bangladesh",
+   "Work": 488,
+   "Studies": 1669,
+   "Family": 1320,
+   "Other": 3
+  },
+  {
+   "country": "Philippines",
+   "Work": 1282,
+   "Studies": 159,
+   "Family": 1547,
+   "Other": 16
+  },
+  {
+   "country": "China",
+   "Work": 1243,
+   "Studies": 761,
+   "Family": 527,
+   "Other": 11
+  },
+  {
+   "country": "Viet Nam",
+   "Work": 1204,
+   "Studies": 568,
+   "Family": 715,
+   "Other": 20
+  },
+  {
+   "country": "Nepal",
+   "Work": 178,
+   "Studies": 914,
+   "Family": 868,
+   "Other": 3
+  },
+  {
+   "country": "Pakistan",
+   "Work": 187,
+   "Studies": 659,
+   "Family": 602,
+   "Other": 11
+  },
+  {
+   "country": "Somalia",
+   "Work": 0,
+   "Studies": 2,
+   "Family": 1374,
+   "Other": 2
+  }
+ ],
+ "temporary_protection_monthly": [
+  {
+   "month": "2022-03",
+   "count": 14408
+  },
+  {
+   "month": "2022-04",
+   "count": 6501
+  },
+  {
+   "month": "2022-05",
+   "count": 4799
+  },
+  {
+   "month": "2022-06",
+   "count": 4922
+  },
+  {
+   "month": "2022-07",
+   "count": 3881
+  },
+  {
+   "month": "2022-08",
+   "count": 3249
+  },
+  {
+   "month": "2022-09",
+   "count": 2759
+  },
+  {
+   "month": "2022-10",
+   "count": 2822
+  },
+  {
+   "month": "2022-11",
+   "count": 2022
+  },
+  {
+   "month": "2022-12",
+   "count": 1938
+  },
+  {
+   "month": "2023-01",
+   "count": 2044
+  },
+  {
+   "month": "2023-02",
+   "count": 1936
+  },
+  {
+   "month": "2023-03",
+   "count": 1743
+  },
+  {
+   "month": "2023-04",
+   "count": 1209
+  },
+  {
+   "month": "2023-05",
+   "count": 1789
+  },
+  {
+   "month": "2023-06",
+   "count": 3229
+  },
+  {
+   "month": "2023-07",
+   "count": 2376
+  },
+  {
+   "month": "2023-08",
+   "count": 1289
+  },
+  {
+   "month": "2023-09",
+   "count": 1159
+  },
+  {
+   "month": "2023-10",
+   "count": 1032
+  },
+  {
+   "month": "2023-11",
+   "count": 877
+  },
+  {
+   "month": "2023-12",
+   "count": 742
+  },
+  {
+   "month": "2024-01",
+   "count": 707
+  },
+  {
+   "month": "2024-02",
+   "count": 700
+  },
+  {
+   "month": "2024-03",
+   "count": 817
+  },
+  {
+   "month": "2024-04",
+   "count": 808
+  },
+  {
+   "month": "2024-05",
+   "count": 1074
+  },
+  {
+   "month": "2024-06",
+   "count": 2431
+  },
+  {
+   "month": "2024-07",
+   "count": 1620
+  },
+  {
+   "month": "2024-08",
+   "count": 1044
+  },
+  {
+   "month": "2024-09",
+   "count": 946
+  },
+  {
+   "month": "2024-10",
+   "count": 881
+  },
+  {
+   "month": "2024-11",
+   "count": 835
+  },
+  {
+   "month": "2024-12",
+   "count": 754
+  },
+  {
+   "month": "2025-01",
+   "count": 647
+  },
+  {
+   "month": "2025-02",
+   "count": 579
+  },
+  {
+   "month": "2025-03",
+   "count": 594
+  },
+  {
+   "month": "2025-04",
+   "count": 624
+  },
+  {
+   "month": "2025-05",
+   "count": 866
+  },
+  {
+   "month": "2025-06",
+   "count": 1711
+  },
+  {
+   "month": "2025-07",
+   "count": 1556
+  },
+  {
+   "month": "2025-08",
+   "count": 923
+  },
+  {
+   "month": "2025-09",
+   "count": 1291
+  },
+  {
+   "month": "2025-10",
+   "count": 1146
+  },
+  {
+   "month": "2025-11",
+   "count": 958
+  },
+  {
+   "month": "2025-12",
+   "count": 1123
+  },
+  {
+   "month": "2026-01",
+   "count": 694
+  },
+  {
+   "month": "2026-02",
+   "count": 603
+  },
+  {
+   "month": "2026-03",
+   "count": 656
+  },
+  {
+   "month": "2026-04",
+   "count": 653
+  },
+  {
+   "month": "2026-05",
+   "count": 609
+  },
+  {
+   "month": "2026-06",
+   "count": 1881
+  },
+  {
+   "month": "2026-07",
+   "count": 1081
+  },
+  {
+   "month": "2026-08",
+   "count": 656
+  },
+  {
+   "month": "2026-09",
+   "count": 621
+  },
+  {
+   "month": "2026-10",
+   "count": 602
+  },
+  {
+   "month": "2026-11",
+   "count": 657
+  }
+ ],
+ "citizenship_apps_monthly": [
+  {
+   "month": "2015-01",
+   "count": 1173
+  },
+  {
+   "month": "2015-02",
+   "count": 863
+  },
+  {
+   "month": "2015-03",
+   "count": 929
+  },
+  {
+   "month": "2015-04",
+   "count": 935
+  },
+  {
+   "month": "2015-05",
+   "count": 780
+  },
+  {
+   "month": "2015-06",
+   "count": 986
+  },
+  {
+   "month": "2015-07",
+   "count": 830
+  },
+  {
+   "month": "2015-08",
+   "count": 759
+  },
+  {
+   "month": "2015-09",
+   "count": 843
+  },
+  {
+   "month": "2015-10",
+   "count": 960
+  },
+  {
+   "month": "2015-11",
+   "count": 964
+  },
+  {
+   "month": "2015-12",
+   "count": 1016
+  },
+  {
+   "month": "2016-01",
+   "count": 991
+  },
+  {
+   "month": "2016-02",
+   "count": 1030
+  },
+  {
+   "month": "2016-03",
+   "count": 993
+  },
+  {
+   "month": "2016-04",
+   "count": 901
+  },
+  {
+   "month": "2016-05",
+   "count": 788
+  },
+  {
+   "month": "2016-06",
+   "count": 933
+  },
+  {
+   "month": "2016-07",
+   "count": 616
+  },
+  {
+   "month": "2016-08",
+   "count": 846
+  },
+  {
+   "month": "2016-09",
+   "count": 873
+  },
+  {
+   "month": "2016-10",
+   "count": 1132
+  },
+  {
+   "month": "2016-11",
+   "count": 1342
+  },
+  {
+   "month": "2016-12",
+   "count": 681
+  },
+  {
+   "month": "2017-01",
+   "count": 643
+  },
+  {
+   "month": "2017-02",
+   "count": 879
+  },
+  {
+   "month": "2017-03",
+   "count": 1058
+  },
+  {
+   "month": "2017-04",
+   "count": 648
+  },
+  {
+   "month": "2017-05",
+   "count": 810
+  },
+  {
+   "month": "2017-06",
+   "count": 899
+  },
+  {
+   "month": "2017-07",
+   "count": 721
+  },
+  {
+   "month": "2017-08",
+   "count": 1002
+  },
+  {
+   "month": "2017-09",
+   "count": 1025
+  },
+  {
+   "month": "2017-10",
+   "count": 1117
+  },
+  {
+   "month": "2017-11",
+   "count": 1144
+  },
+  {
+   "month": "2017-12",
+   "count": 758
+  },
+  {
+   "month": "2018-01",
+   "count": 1120
+  },
+  {
+   "month": "2018-02",
+   "count": 997
+  },
+  {
+   "month": "2018-03",
+   "count": 982
+  },
+  {
+   "month": "2018-04",
+   "count": 978
+  },
+  {
+   "month": "2018-05",
+   "count": 878
+  },
+  {
+   "month": "2018-06",
+   "count": 1084
+  },
+  {
+   "month": "2018-07",
+   "count": 925
+  },
+  {
+   "month": "2018-08",
+   "count": 875
+  },
+  {
+   "month": "2018-09",
+   "count": 715
+  },
+  {
+   "month": "2018-10",
+   "count": 1212
+  },
+  {
+   "month": "2018-11",
+   "count": 1070
+  },
+  {
+   "month": "2018-12",
+   "count": 840
+  },
+  {
+   "month": "2019-01",
+   "count": 1156
+  },
+  {
+   "month": "2019-02",
+   "count": 978
+  },
+  {
+   "month": "2019-03",
+   "count": 1028
+  },
+  {
+   "month": "2019-04",
+   "count": 983
+  },
+  {
+   "month": "2019-05",
+   "count": 896
+  },
+  {
+   "month": "2019-06",
+   "count": 819
+  },
+  {
+   "month": "2019-07",
+   "count": 993
+  },
+  {
+   "month": "2019-08",
+   "count": 897
+  },
+  {
+   "month": "2019-09",
+   "count": 1021
+  },
+  {
+   "month": "2019-10",
+   "count": 1162
+  },
+  {
+   "month": "2019-11",
+   "count": 1058
+  },
+  {
+   "month": "2019-12",
+   "count": 971
+  },
+  {
+   "month": "2020-01",
+   "count": 1130
+  },
+  {
+   "month": "2020-02",
+   "count": 1129
+  },
+  {
+   "month": "2020-03",
+   "count": 994
+  },
+  {
+   "month": "2020-04",
+   "count": 669
+  },
+  {
+   "month": "2020-05",
+   "count": 762
+  },
+  {
+   "month": "2020-06",
+   "count": 843
+  },
+  {
+   "month": "2020-07",
+   "count": 685
+  },
+  {
+   "month": "2020-08",
+   "count": 683
+  },
+  {
+   "month": "2020-09",
+   "count": 1085
+  },
+  {
+   "month": "2020-10",
+   "count": 1043
+  },
+  {
+   "month": "2020-11",
+   "count": 1381
+  },
+  {
+   "month": "2020-12",
+   "count": 1165
+  },
+  {
+   "month": "2021-01",
+   "count": 1169
+  },
+  {
+   "month": "2021-02",
+   "count": 1081
+  },
+  {
+   "month": "2021-03",
+   "count": 1224
+  },
+  {
+   "month": "2021-04",
+   "count": 1202
+  },
+  {
+   "month": "2021-05",
+   "count": 1349
+  },
+  {
+   "month": "2021-06",
+   "count": 1532
+  },
+  {
+   "month": "2021-07",
+   "count": 1124
+  },
+  {
+   "month": "2021-08",
+   "count": 1117
+  },
+  {
+   "month": "2021-09",
+   "count": 1069
+  },
+  {
+   "month": "2021-10",
+   "count": 1034
+  },
+  {
+   "month": "2021-11",
+   "count": 1415
+  },
+  {
+   "month": "2021-12",
+   "count": 1050
+  },
+  {
+   "month": "2022-01",
+   "count": 1126
+  },
+  {
+   "month": "2022-02",
+   "count": 903
+  },
+  {
+   "month": "2022-03",
+   "count": 998
+  },
+  {
+   "month": "2022-04",
+   "count": 897
+  },
+  {
+   "month": "2022-05",
+   "count": 988
+  },
+  {
+   "month": "2022-06",
+   "count": 1231
+  },
+  {
+   "month": "2022-07",
+   "count": 1156
+  },
+  {
+   "month": "2022-08",
+   "count": 1304
+  },
+  {
+   "month": "2022-09",
+   "count": 965
+  },
+  {
+   "month": "2022-10",
+   "count": 1212
+  },
+  {
+   "month": "2022-11",
+   "count": 1088
+  },
+  {
+   "month": "2022-12",
+   "count": 1052
+  },
+  {
+   "month": "2023-01",
+   "count": 1330
+  },
+  {
+   "month": "2023-02",
+   "count": 1078
+  },
+  {
+   "month": "2023-03",
+   "count": 1491
+  },
+  {
+   "month": "2023-04",
+   "count": 1194
+  },
+  {
+   "month": "2023-05",
+   "count": 1366
+  },
+  {
+   "month": "2023-06",
+   "count": 1851
+  },
+  {
+   "month": "2023-07",
+   "count": 1843
+  },
+  {
+   "month": "2023-08",
+   "count": 1847
+  },
+  {
+   "month": "2023-09",
+   "count": 1412
+  },
+  {
+   "month": "2023-10",
+   "count": 1437
+  },
+  {
+   "month": "2023-11",
+   "count": 1639
+  },
+  {
+   "month": "2023-12",
+   "count": 1805
+  },
+  {
+   "month": "2024-01",
+   "count": 1369
+  },
+  {
+   "month": "2024-02",
+   "count": 1238
+  },
+  {
+   "month": "2024-03",
+   "count": 1269
+  },
+  {
+   "month": "2024-04",
+   "count": 1226
+  },
+  {
+   "month": "2024-05",
+   "count": 1065
+  },
+  {
+   "month": "2024-06",
+   "count": 1368
+  },
+  {
+   "month": "2024-07",
+   "count": 2069
+  },
+  {
+   "month": "2024-08",
+   "count": 1789
+  },
+  {
+   "month": "2024-09",
+   "count": 2124
+  },
+  {
+   "month": "2024-10",
+   "count": 1496
+  },
+  {
+   "month": "2024-11",
+   "count": 1188
+  },
+  {
+   "month": "2024-12",
+   "count": 873
+  },
+  {
+   "month": "2025-01",
+   "count": 877
+  },
+  {
+   "month": "2025-02",
+   "count": 617
+  },
+  {
+   "month": "2025-03",
+   "count": 665
+  },
+  {
+   "month": "2025-04",
+   "count": 687
+  },
+  {
+   "month": "2025-05",
+   "count": 545
+  },
+  {
+   "month": "2025-06",
+   "count": 807
+  },
+  {
+   "month": "2025-07",
+   "count": 956
+  },
+  {
+   "month": "2025-08",
+   "count": 657
+  },
+  {
+   "month": "2025-09",
+   "count": 962
+  },
+  {
+   "month": "2025-10",
+   "count": 1213
+  },
+  {
+   "month": "2025-11",
+   "count": 1473
+  },
+  {
+   "month": "2025-12",
+   "count": 1775
+  },
+  {
+   "month": "2026-01",
+   "count": 1291
+  },
+  {
+   "month": "2026-02",
+   "count": 957
+  },
+  {
+   "month": "2026-03",
+   "count": 978
+  },
+  {
+   "month": "2026-04",
+   "count": 612
+  },
+  {
+   "month": "2026-05",
+   "count": 498
+  },
+  {
+   "month": "2026-06",
+   "count": 651
+  },
+  {
+   "month": "2026-07",
+   "count": 631
+  },
+  {
+   "month": "2026-08",
+   "count": 523
+  },
+  {
+   "month": "2026-09",
+   "count": 682
+  },
+  {
+   "month": "2026-10",
+   "count": 684
+  },
+  {
+   "month": "2026-11",
+   "count": 1039
+  }
+ ],
+ "citizenship_decisions_yearly": [
+  {
+   "year": 2015,
+   "positive": 7435,
+   "negative": 1579,
+   "decisions": 9014,
+   "approval": 0.8248
+  },
+  {
+   "year": 2016,
+   "positive": 8895,
+   "negative": 2420,
+   "decisions": 11315,
+   "approval": 0.7861
+  },
+  {
+   "year": 2017,
+   "positive": 11687,
+   "negative": 2223,
+   "decisions": 13910,
+   "approval": 0.8402
+  },
+  {
+   "year": 2018,
+   "positive": 8640,
+   "negative": 1765,
+   "decisions": 10405,
+   "approval": 0.8304
+  },
+  {
+   "year": 2019,
+   "positive": 9001,
+   "negative": 1440,
+   "decisions": 10441,
+   "approval": 0.8621
+  },
+  {
+   "year": 2020,
+   "positive": 7193,
+   "negative": 1172,
+   "decisions": 8549,
+   "approval": 0.8599
+  },
+  {
+   "year": 2021,
+   "positive": 6070,
+   "negative": 834,
+   "decisions": 7037,
+   "approval": 0.8792
+  },
+  {
+   "year": 2022,
+   "positive": 9518,
+   "negative": 1076,
+   "decisions": 10786,
+   "approval": 0.8984
+  },
+  {
+   "year": 2023,
+   "positive": 11593,
+   "negative": 1331,
+   "decisions": 13330,
+   "approval": 0.897
+  },
+  {
+   "year": 2024,
+   "positive": 12417,
+   "negative": 1261,
+   "decisions": 14116,
+   "approval": 0.9078
+  },
+  {
+   "year": 2025,
+   "positive": 13479,
+   "negative": 1749,
+   "decisions": 15812,
+   "approval": 0.8851
+  },
+  {
+   "year": 2026,
+   "positive": 11850,
+   "negative": 2214,
+   "decisions": 14631,
+   "approval": 0.8426
+  }
+ ],
+ "asylum_yearly": [
+  {
+   "year": 2015,
+   "Another EU country responsible": 1038,
+   "Protection granted": 1879,
+   "Rejected": 1220,
+   "Withdrawn, expired or other": 3329,
+   "recognition_rate": 0.6063,
+   "applications": 32477
+  },
+  {
+   "year": 2016,
+   "Another EU country responsible": 2056,
+   "Protection granted": 7745,
+   "Rejected": 14282,
+   "Withdrawn, expired or other": 4125,
+   "recognition_rate": 0.3516,
+   "applications": 5647
+  },
+  {
+   "year": 2017,
+   "Another EU country responsible": 457,
+   "Protection granted": 3784,
+   "Rejected": 3996,
+   "Withdrawn, expired or other": 1181,
+   "recognition_rate": 0.4864,
+   "applications": 5047
+  },
+  {
+   "year": 2018,
+   "Another EU country responsible": 396,
+   "Protection granted": 2747,
+   "Rejected": 1975,
+   "Withdrawn, expired or other": 1261,
+   "recognition_rate": 0.5817,
+   "applications": 4548
+  },
+  {
+   "year": 2019,
+   "Another EU country responsible": 418,
+   "Protection granted": 2961,
+   "Rejected": 2875,
+   "Withdrawn, expired or other": 1240,
+   "recognition_rate": 0.5074,
+   "applications": 4550
+  },
+  {
+   "year": 2020,
+   "Another EU country responsible": 339,
+   "Protection granted": 2066,
+   "Rejected": 2143,
+   "Withdrawn, expired or other": 173,
+   "recognition_rate": 0.4909,
+   "applications": 3209
+  },
+  {
+   "year": 2021,
+   "Another EU country responsible": 279,
+   "Protection granted": 2132,
+   "Rejected": 1536,
+   "Withdrawn, expired or other": 139,
+   "recognition_rate": 0.5812,
+   "applications": 2545
+  },
+  {
+   "year": 2022,
+   "Another EU country responsible": 447,
+   "Protection granted": 1775,
+   "Rejected": 1333,
+   "Withdrawn, expired or other": 369,
+   "recognition_rate": 0.5711,
+   "applications": 5827
+  },
+  {
+   "year": 2023,
+   "Another EU country responsible": 352,
+   "Protection granted": 1616,
+   "Rejected": 1094,
+   "Withdrawn, expired or other": 594,
+   "recognition_rate": 0.5963,
+   "applications": 5372
+  },
+  {
+   "year": 2024,
+   "Another EU country responsible": 449,
+   "Protection granted": 1607,
+   "Rejected": 1139,
+   "Withdrawn, expired or other": 1018,
+   "recognition_rate": 0.5852,
+   "applications": 2948
+  },
+  {
+   "year": 2025,
+   "Another EU country responsible": 401,
+   "Protection granted": 2300,
+   "Rejected": 2056,
+   "Withdrawn, expired or other": 543,
+   "recognition_rate": 0.528,
+   "applications": 2550
+  },
+  {
+   "year": 2026,
+   "Another EU country responsible": 408,
+   "Protection granted": 1690,
+   "Rejected": 1408,
+   "Withdrawn, expired or other": 547,
+   "recognition_rate": 0.5455,
+   "applications": 2139
+  }
+ ]
+}

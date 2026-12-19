@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finland Immigration Statistics — Migri data explained</title>
+<meta name="description" content="Approval rates, rule changes, nationalities, citizenship and asylum trends from Finnish Immigration Service (Migri) data, updated automatically.">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f7f6f3;
+    --surface: #ffffff;
+    --text: #191919;
+    --text-2: #5f5f5f;
+    --rule: #e4e2dc;
+    --grid: #ecebe7;
+    --accent: #1b64be;
+    --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #6a4ce2;
+    --other: #b9b7b0;
+    --event: #8a8780;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg: #121212; --surface: #191919; --text: #efefef; --text-2: #a3a3a3;
+      --rule: #2c2c2c; --grid: #262626; --accent: #6aabf1;
+      --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #9887ef;
+      --other: #4a4a4a; --event: #8f8f8f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 56px 0 28px; border-bottom: 1px solid var(--rule); }
+  .eyebrow { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--text-2); margin: 0 0 10px; }
+  h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.1; margin: 0 0 14px; letter-spacing: -.02em; }
+  .lede { font-size: 19px; color: var(--text-2); max-width: 720px; margin: 0; }
+  .meta { font-size: 13px; color: var(--text-2); margin-top: 18px; }
+  .meta a { color: var(--accent); }
+  nav { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 92%, transparent);
+        backdrop-filter: blur(6px); border-bottom: 1px solid var(--rule); }
+  nav .wrap { display: flex; gap: 22px; overflow-x: auto; padding-top: 12px; padding-bottom: 12px; font-size: 14px; }
+  nav a { color: var(--text-2); text-decoration: none; white-space: nowrap; }
+  nav a:hover { color: var(--text); }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin: 28px 0 8px; }
+  .kpi { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 18px 20px; }
+  .kpi .v { font-size: 32px; font-weight: 650; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+  .kpi .l { font-size: 14px; color: var(--text-2); }
+  section { padding: 44px 0 12px; }
+  section > h2 { font-size: 28px; margin: 0 0 6px; letter-spacing: -.01em; }
+  .num { color: var(--text-2); font-weight: 500; margin-right: 6px; }
+  .intro { color: var(--text-2); max-width: 760px; margin: 0 0 22px; }
+  .findings { background: var(--surface); border: 1px solid var(--rule); border-left: 4px solid var(--accent);
+              border-radius: 10px; padding: 14px 20px; margin: 0 0 20px; }
+  .findings ul { margin: 6px 0; padding-left: 20px; }
+  .findings li { margin: 4px 0; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: 18px; }
+  @media (max-width: 520px) { .grid2 { grid-template-columns: 1fr; } }
+  .card { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 18px 18px 12px; margin-bottom: 18px; min-width: 0; }
+  .card h3 { font-size: 16px; margin: 0 0 2px; }
+  .card .sub { font-size: 13px; color: var(--text-2); margin: 0 0 12px; }
+  .chart { position: relative; height: 320px; }
+  .chart.tall { height: 560px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--text-2); margin: 0 0 8px; }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+  details { margin-top: 8px; font-size: 13px; color: var(--text-2); }
+  summary { cursor: pointer; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; margin-top: 8px; }
+  th, td { text-align: right; padding: 5px 8px; border-bottom: 1px solid var(--rule); }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--text-2); font-weight: 600; }
+  .scroll { max-height: 320px; overflow: auto; }
+  .up { color: var(--s3); } .down { color: #dc3c3d; }
+  .events { list-style: none; padding: 0; margin: 10px 0 0; font-size: 13px; color: var(--text-2); }
+  .events li { padding: 3px 0; }
+  .events b { color: var(--text); font-variant-numeric: tabular-nums; display: inline-block; min-width: 92px; }
+  .events a, .intro a { color: var(--accent); }
+  footer { border-top: 1px solid var(--rule); margin-top: 40px; padding: 26px 0 50px; font-size: 14px; color: var(--text-2); }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Finnish Immigration Service data · 2015 to today</p>
+    <h1>Who gets to come to Finland, and how that's changing</h1>
+    <p class="lede">Applications and decisions from Migri's public statistics, pulled automatically twice a week. Approval rates, the effect of recent rule changes, where applicants come from, and trends in citizenship and asylum.</p>
+    <p class="meta" id="meta">Loading data…</p>
+  </div>
+</header>
+<nav><div class="wrap">
+  <a href="#approval">1 · Approval rates</a>
+  <a href="#rules">2 · Rule changes</a>
+  <a href="#who">3 · Who is coming</a>
+  <a href="#citizenship">4 · Citizenship &amp; asylum</a>
+  <a href="#method">Method</a>
+</div></nav>
+
+<main class="wrap">
+  <div class="kpis" id="kpis"></div>
+
+  <section id="approval">
+    <h2><span class="num">1</span>Approval rates</h2>
+    <p class="intro">Share of first residence permit decisions that were positive, counting only cases decided on the merits (positive ÷ positive + negative). Withdrawn, expired and inadmissible cases are left out.</p>
+    <div class="findings" id="f-approval"></div>
+    <div class="grid2">
+      <div class="card">
+        <h3>Approval rate by grounds</h3>
+        <p class="sub" id="sub-approval">First residence permits, by year</p>
+        <div class="legend" id="lg-approval"></div>
+        <div class="chart"><canvas id="c-approval"></canvas></div>
+        <details><summary>Show data</summary><div class="scroll" id="t-approval"></div></details>
+      </div>
+      <div class="card">
+        <h3>Work permits: approval by nationality</h3>
+        <p class="sub" id="sub-work"></p>
+        <div class="scroll" id="t-work" style="max-height:none"></div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Approval rate by nationality</h3>
+      <p class="sub" id="sub-country"></p>
+      <div class="chart tall"><canvas id="c-country"></canvas></div>
+      <details><summary>Show data</summary><div class="scroll" id="t-country"></div></details>
+    </div>
+  </section>
+
+  <section id="rules">
+    <h2><span class="num">2</span>Rule changes</h2>
+    <p class="intro">Monthly applications for a first residence permit, with Finland's main rule changes marked. Student applications peak every summer, so compare the same months across years.</p>
+    <div class="findings" id="f-rules"></div>
+    <div class="card">
+      <h3>First residence permit applications per month</h3>
+      <p class="sub">By grounds · dashed lines mark rule changes (numbered below)</p>
+      <div class="legend" id="lg-monthly"></div>
+      <div class="chart"><canvas id="c-monthly"></canvas></div>
+      <ol class="events" id="events"></ol>
+      <details><summary>Show data</summary><div class="scroll" id="t-monthly"></div></details>
+    </div>
+    <div class="card">
+      <h3 id="h-ytd">Same months, different years</h3>
+      <p class="sub" id="sub-ytd"></p>
+      <div class="legend" id="lg-ytd"></div>
+      <div class="chart"><canvas id="c-ytd"></canvas></div>
+      <details><summary>Show data</summary><div class="scroll" id="t-ytd"></div></details>
+    </div>
+  </section>
+
+  <section id="who">
+    <h2><span class="num">3</span>Who is coming</h2>
+    <p class="intro">Nationalities of people applying for a first residence permit, and the grounds they apply on.</p>
+    <div class="findings" id="f-who"></div>
+    <div class="grid2">
+      <div class="card">
+        <h3>Top 10 nationalities</h3>
+        <p class="sub" id="sub-top"></p>
+        <div class="chart"><canvas id="c-top"></canvas></div>
+        <details><summary>Show data</summary><div class="scroll" id="t-top"></div></details>
+      </div>
+      <div class="card">
+        <h3>Why they apply</h3>
+        <p class="sub" id="sub-mix"></p>
+        <div class="legend" id="lg-mix"></div>
+        <div class="chart"><canvas id="c-mix"></canvas></div>
+        <details><summary>Show data</summary><div class="scroll" id="t-mix"></div></details>
+      </div>
+    </div>
+    <div class="card">
+      <h3>How the mix has shifted</h3>
+      <p class="sub">First residence permit applications per year (full years)</p>
+      <div class="legend" id="lg-trend"></div>
+      <div class="chart"><canvas id="c-trend"></canvas></div>
+      <details><summary>Show data</summary><div class="scroll" id="t-trend"></div></details>
+    </div>
+  </section>
+
+  <section id="citizenship">
+    <h2><span class="num">4</span>Citizenship &amp; asylum</h2>
+    <p class="intro">Citizenship applications and decisions, and the outcomes of asylum applications.</p>
+    <div class="findings" id="f-cit"></div>
+    <div class="grid2">
+      <div class="card">
+        <h3>Citizenship applications per month</h3>
+        <p class="sub">Dashed line: residence requirement raised from 5 to 8 years (1 Oct 2024)</p>
+        <div class="chart"><canvas id="c-cit"></canvas></div>
+        <details><summary>Show data</summary><div class="scroll" id="t-cit"></div></details>
+      </div>
+      <div class="card">
+        <h3>Asylum decisions by outcome</h3>
+        <p class="sub" id="sub-asy">Per year · recognition rate in the table</p>
+        <div class="legend" id="lg-asy"></div>
+        <div class="chart"><canvas id="c-asy"></canvas></div>
+        <details><summary>Show data</summary><div class="scroll" id="t-asy"></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <h2>Method &amp; caveats</h2>
+    <ul class="intro" style="padding-left:20px">
+      <li>Source: <a href="https://statistics.migri.fi">statistics.migri.fi</a>, the Finnish Immigration Service's public statistics. A GitHub Action downloads the full dataset twice a week and rebuilds this page when new numbers appear.</li>
+      <li>Decisions are counted in the month they were entered in the register, so applications and decisions in the same month aren't the same people.</li>
+      <li>One person can get several decisions. The latest year is partial; charts that compare years use full years or the same months.</li>
+      <li>Nationality, sex and age are separate breakdowns in the source, not a cross-tabulation.</li>
+      <li>Asylum "recognition rate" = protection granted ÷ (granted + rejected), leaving out transfers to other EU countries, withdrawals and expired cases.</li>
+    </ul>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  Built by <a href="https://github.com/rislam21">Rabiul Islam</a> · Code and data: <a href="https://github.com/rislam21/finland-immigration-stats">github.com/rislam21/finland-immigration-stats</a> · Data © Finnish Immigration Service
+</div></footer>
+
+<script>
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const C = { s1: css('--s1'), s2: css('--s2'), s3: css('--s3'), s4: css('--s4'), other: css('--other'),
+            text: css('--text'), text2: css('--text-2'), grid: css('--grid'), event: css('--event'), surface: css('--surface') };
+const GROUND_COLORS = { Work: C.s1, Studies: C.s2, Family: C.s3 };
+const fmt = n => n == null ? '–' : Math.round(n).toLocaleString('en-GB');
+const pct = (n, d = 0) => n == null ? '–' : (n * 100).toFixed(d) + '%';
+const monthName = ym => new Date(ym + '-01T00:00:00').toLocaleDateString('en-GB', { month: 'short', year: 'numeric' });
+const $ = id => document.getElementById(id);
+
+Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+Chart.defaults.font.size = 12;
+Chart.defaults.color = C.text2;
+Chart.defaults.borderColor = C.grid;
+Chart.defaults.plugins.legend.display = false;
+Chart.defaults.plugins.tooltip.backgroundColor = C.text;
+Chart.defaults.plugins.tooltip.titleColor = C.surface;
+Chart.defaults.plugins.tooltip.bodyColor = C.surface;
+Chart.defaults.plugins.tooltip.padding = 10;
+Chart.defaults.plugins.tooltip.cornerRadius = 8;
+Chart.defaults.plugins.tooltip.boxPadding = 4;
+Chart.defaults.maintainAspectRatio = false;
+
+function legend(id, items) {
+  $(id).innerHTML = items.map(([l, c]) => `<span><i style="background:${c}"></i>${l}</span>`).join('');
+}
+function table(id, cols, rows) {
+  $(id).innerHTML = '<table><thead><tr>' + cols.map(c => `<th>${c[0]}</th>`).join('') + '</tr></thead><tbody>' +
+    rows.map(r => '<tr>' + cols.map(c => `<td>${c[1](r)}</td>`).join('') + '</tr>').join('') + '</tbody></table>';
+}
+// Vertical dashed lines for policy events on a category x-axis of 'YYYY-MM' labels
+const eventLines = {
+  id: 'eventLines',
+  afterDatasetsDraw(chart, args, opts) {
+    const { ctx, chartArea: a, scales: { x } } = chart;
+    const byMonth = {};
+    (opts.events || []).forEach((e, i) => { (byMonth[e.date.slice(0, 7)] ||= []).push(i + 1); });
+    Object.entries(byMonth).forEach(([m, nums]) => {
+      const idx = chart.data.labels.indexOf(m);
+      if (idx < 0) return;
+      const px = x.getPixelForValue(idx);
+      ctx.save(); ctx.strokeStyle = C.event; ctx.setLineDash([4, 4]); ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(px, a.top + 14); ctx.lineTo(px, a.bottom); ctx.stroke();
+      if (opts.numbered) { ctx.setLineDash([]); ctx.fillStyle = C.text2; ctx.font = '600 11px sans-serif';
+        ctx.textAlign = 'center'; ctx.fillText(nums.join('·'), px, a.top + 10); }
+      ctx.restore();
+    });
+  }
+};
+const lineDefaults = { borderWidth: 2, pointRadius: 0, pointHoverRadius: 5, pointHitRadius: 10, cubicInterpolationMode: 'monotone' };
+const axisPct = { ticks: { callback: v => Math.round(v * 100) + '%' }, grid: { color: C.grid } };
+
+fetch('data/insights.json').then(r => r.json()).then(D => {
+  const latest = monthName(D.latest_month);
+  const p12 = `${monthName(D.last12[0])} – ${latest}`;
+  $('meta').innerHTML = `Data through <b>${latest}</b> · page rebuilt ${new Date(D.generated_at_utc).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })} · Source: <a href="https://statistics.migri.fi">Finnish Immigration Service</a>`;
+
+  // ---------- KPIs
+  const ly = +D.latest_month.slice(0, 4);
+  const partial = D.full_years.includes(ly) ? '' : ` · *${ly} = Jan–${new Date(D.latest_month + '-01T00:00:00').toLocaleDateString('en-GB', { month: 'short' })}`;
+  $('sub-approval').textContent = 'First residence permits, by year' + partial;
+  $('sub-asy').textContent = 'Per year · recognition rate in the table' + partial;
+  const H = D.headline;
+  const kp = [
+    [fmt(H.applications_12m), `applications in the last 12 months (${H.applications_change >= 0 ? '+' : ''}${pct(H.applications_change, 1)} vs previous 12)`],
+    [fmt(H.decisions_12m), 'decisions in the last 12 months'],
+    [pct(H.approval_12m), 'of merit decisions were positive (all case types, last 12 months)'],
+    [D.top_countries_12m[0].country, 'largest source of first residence permit applications'],
+  ];
+  $('kpis').innerHTML = kp.map(([v, l]) => `<div class="kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('');
+
+  // ---------- 1. Approval by grounds
+  const yrs = [...new Set(D.approval_by_grounds_year.map(r => r.year))];
+  const ag = g => yrs.map(y => (D.approval_by_grounds_year.find(r => r.year === y && r.grounds === g) || {}).approval);
+  const yLabels = yrs.map(y => y === +D.latest_month.slice(0, 4) && !D.full_years.includes(y) ? `${y}*` : String(y));
+  new Chart($('c-approval'), {
+    type: 'line',
+    data: { labels: yLabels, datasets: ['Work', 'Studies', 'Family'].map(g => ({ label: g, data: ag(g), borderColor: GROUND_COLORS[g], backgroundColor: GROUND_COLORS[g], ...lineDefaults, pointRadius: 2.5 })) },
+    options: { interaction: { mode: 'index', intersect: false }, scales: { y: { ...axisPct, min: .6, max: 1 }, x: { grid: { display: false } } },
+      plugins: { tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${pct(c.raw, 1)}` } } } }
+  });
+  legend('lg-approval', [['Work', C.s1], ['Studies', C.s2], ['Family', C.s3]]);
+  table('t-approval', [['Year', r => r.year], ['Grounds', r => r.grounds], ['Positive', r => fmt(r.positive)], ['Negative', r => fmt(r.negative)], ['Approval', r => pct(r.approval, 1)]], D.approval_by_grounds_year);
+
+  // work approval by country table
+  $('sub-work').textContent = `First work-based permits, ${p12} vs the 12 months before`;
+  table('t-work', [['Nationality', r => r.country], ['Decisions', r => fmt(r.decisions)], ['Before', r => pct(r.approval_prev)],
+    ['Now', r => `<b>${pct(r.approval)}</b>`],
+    ['Change', r => { const d = (r.approval - r.approval_prev) * 100; return `<span class="${d >= 0 ? 'up' : 'down'}">${d >= 0 ? '▲' : '▼'} ${Math.abs(d).toFixed(0)} pts</span>`; }]],
+    D.work_approval_by_country);
+
+  // approval by country
+  const ac = D.approval_by_country_12m;
+  $('sub-country').textContent = `First residence permits, all grounds, ${p12} · nationalities with at least 300 decisions`;
+  new Chart($('c-country'), {
+    type: 'bar',
+    data: { labels: ac.map(r => r.country), datasets: [{ data: ac.map(r => r.approval), backgroundColor: C.s1, borderRadius: 4, barPercentage: .75, categoryPercentage: .9 }] },
+    options: { indexAxis: 'y', scales: { x: { ...axisPct, min: .5, max: 1 }, y: { grid: { display: false }, ticks: { autoSkip: false } } },
+      plugins: { tooltip: { callbacks: { label: c => ` ${pct(c.raw, 1)} positive · ${fmt(ac[c.dataIndex].decisions)} decisions` } } } }
+  });
+  table('t-country', [['Nationality', r => r.country], ['Decisions', r => fmt(r.decisions)], ['Positive', r => fmt(r.positive)], ['Negative', r => fmt(r.negative)], ['Approval', r => pct(r.approval, 1)]], [...ac].reverse());
+
+  // findings 1
+  const fy = D.full_years[D.full_years.length - 1];
+  const A = (y, g) => (D.approval_by_grounds_year.find(r => r.year === y && r.grounds === g) || {}).approval;
+  const peakWork = Math.max(...D.full_years.filter(y => y >= 2021).map(y => A(y, 'Work')));
+  const wSorted = [...D.work_approval_by_country].sort((a, b) => (a.approval - a.approval_prev) - (b.approval - b.approval_prev));
+  const worst = wSorted.slice(0, 2), best = wSorted[wSorted.length - 1];
+  $('f-approval').innerHTML = `<b>Key findings</b><ul>
+    <li>Work is the hardest route: ${pct(A(fy, 'Work'))} of first work-permit decisions were positive in ${fy}, down from ${pct(peakWork)} at the 2021–2022 peak. Studies (${pct(A(fy, 'Studies'))}) and family (${pct(A(fy, 'Family'))}) stay higher.</li>
+    <li>Rates differ a lot by nationality: from ${pct(ac[0].approval)} for ${ac[0].country} to ${pct(ac[ac.length - 1].approval)} for ${ac[ac.length - 1].country} in the last 12 months.</li>
+    <li>For work permits, approval fell most for ${worst.map(r => `${r.country} (${pct(r.approval_prev)} → ${pct(r.approval)})`).join(' and ')}, while ${best.country} rose (${pct(best.approval_prev)} → ${pct(best.approval)}).</li></ul>`;
+
+  // ---------- 2. Monthly applications with events
+  const mon = D.first_permit_apps_monthly.filter(r => r.month >= '2019-01');
+  const evs = D.policy_events.filter(e => e.area !== 'Asylum' && e.area !== 'Citizenship');
+  new Chart($('c-monthly'), {
+    type: 'line',
+    data: { labels: mon.map(r => r.month), datasets: ['Work', 'Studies', 'Family'].map(g => ({ label: g, data: mon.map(r => r[g]), borderColor: GROUND_COLORS[g], backgroundColor: GROUND_COLORS[g], ...lineDefaults })) },
+    options: { interaction: { mode: 'index', intersect: false },
+      scales: { x: { grid: { display: false }, ticks: { maxRotation: 0, callback(v) { const l = this.getLabelForValue(v); return l.endsWith('-01') ? l.slice(0, 4) : ''; }, autoSkip: false } }, y: { beginAtZero: true } },
+      plugins: { eventLines: { events: evs, numbered: true }, tooltip: { callbacks: { title: c => monthName(c[0].label), label: c => ` ${c.dataset.label}: ${fmt(c.raw)}` } } } },
+    plugins: [eventLines]
+  });
+  legend('lg-monthly', [['Work', C.s1], ['Studies', C.s2], ['Family', C.s3]]);
+  $('events').innerHTML = evs.map((e, i) => `<li><b>${i + 1} · ${new Date(e.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</b> ${e.label}${e.date.slice(0, 7) > D.latest_month ? ' <i>(after the latest data)</i>' : ''} · <a href="${e.source}">source</a></li>`).join('');
+  table('t-monthly', [['Month', r => r.month], ['Work', r => fmt(r.Work)], ['Studies', r => fmt(r.Studies)], ['Family', r => fmt(r.Family)]], [...D.first_permit_apps_monthly].reverse());
+
+  // YTD comparison (last 5 years)
+  const Y = D.first_permit_apps_ytd, yr = Y.rows.slice(-5);
+  $('h-ytd').textContent = `${Y.months}: applications compared across years`;
+  $('sub-ytd').textContent = `First residence permit applications in ${Y.months} of each year, so partial ${D.latest_month.slice(0, 4)} compares fairly`;
+  new Chart($('c-ytd'), {
+    type: 'bar',
+    data: { labels: yr.map(r => r.year), datasets: ['Work', 'Studies', 'Family'].map(g => ({ label: g, data: yr.map(r => r[g]), backgroundColor: GROUND_COLORS[g], borderRadius: 4, borderColor: C.surface, borderWidth: { left: 1, right: 1 } })) },
+    options: { interaction: { mode: 'index', intersect: false }, scales: { x: { grid: { display: false } }, y: { beginAtZero: true } },
+      plugins: { tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${fmt(c.raw)}` } } } }
+  });
+  legend('lg-ytd', [['Work', C.s1], ['Studies', C.s2], ['Family', C.s3]]);
+  table('t-ytd', [['Year', r => r.year], ['Work', r => fmt(r.Work)], ['Studies', r => fmt(r.Studies)], ['Family', r => fmt(r.Family)]], Y.rows);
+  const cur = Y.rows[Y.rows.length - 1], prev = Y.rows[Y.rows.length - 2];
+  const ch = g => (cur[g] / prev[g] - 1);
+  const workPeak = Y.rows.reduce((m, r) => r.Work > m.Work ? r : m);
+  const sign = v => (v >= 0 ? '+' : '−') + pct(Math.abs(v));
+  $('f-rules').innerHTML = `<b>Key findings</b><ul>
+    <li>Work applications fell from ${fmt(workPeak.Work)} (${workPeak.year}) to ${fmt(Y.rows.find(r => r.year === cur.year - 1).Work)} (${cur.year - 1}) in ${Y.months}, a period that included a higher income threshold and the 3/6-month unemployment rule. In ${cur.year} they are ${sign(ch('Work'))} on the year before.</li>
+    <li>Student applications are ${sign(ch('Studies'))} and family applications ${sign(ch('Family'))} in ${Y.months} ${cur.year} compared with ${prev.year}. The family drop follows the June 2025 family reunification changes.</li>
+    <li>The data shows timing, not cause: other factors (the economy, processing capacity, seasonal workers' rules) move these numbers too.</li></ul>`;
+
+  // ---------- 3. Who is coming
+  const top = D.top_countries_12m;
+  $('sub-top').textContent = `First residence permit applications, ${p12}`;
+  new Chart($('c-top'), {
+    type: 'bar',
+    data: { labels: top.map(r => r.country.replace(', Islamic Republic of', '')), datasets: [{ data: top.map(r => r.applications), backgroundColor: C.s1, borderRadius: 4, barPercentage: .75 }] },
+    options: { indexAxis: 'y', scales: { x: { beginAtZero: true }, y: { grid: { display: false } } }, plugins: { tooltip: { callbacks: { label: c => ` ${fmt(c.raw)} applications` } } } }
+  });
+  table('t-top', [['Nationality', r => r.country], ['Applications', r => fmt(r.applications)]], top);
+
+  const mix = D.grounds_mix_top_countries;
+  $('sub-mix').textContent = `Share of first permit applications by grounds, ${p12}`;
+  const share = (r, g) => r[g] / (r.Work + r.Studies + r.Family + r.Other);
+  new Chart($('c-mix'), {
+    type: 'bar',
+    data: { labels: mix.map(r => r.country.replace(', Islamic Republic of', '')),
+      datasets: [['Work', C.s1], ['Studies', C.s2], ['Family', C.s3], ['Other', C.other]].map(([g, c]) => ({ label: g, data: mix.map(r => share(r, g)), raw: mix.map(r => r[g]), backgroundColor: c, borderColor: C.surface, borderWidth: { left: 1, right: 1 }, barPercentage: .75 })) },
+    options: { indexAxis: 'y', interaction: { mode: 'index', intersect: false }, scales: { x: { stacked: true, max: 1, ...axisPct }, y: { stacked: true, grid: { display: false } } },
+      plugins: { tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${pct(c.raw)} (${fmt(c.dataset.raw[c.dataIndex])})` } } } }
+  });
+  legend('lg-mix', [['Work', C.s1], ['Studies', C.s2], ['Family', C.s3], ['Other', C.other]]);
+  table('t-mix', [['Nationality', r => r.country], ['Work', r => fmt(r.Work)], ['Studies', r => fmt(r.Studies)], ['Family', r => fmt(r.Family)], ['Other', r => fmt(r.Other)]], mix);
+
+  const tr = D.country_trend_yearly;
+  const trendC = [[top[0].country, C.s1], [top[1].country, C.s2], [top[2].country, C.s3], ['Russian Federation', C.s4]];
+  new Chart($('c-trend'), {
+    type: 'line',
+    data: { labels: tr.map(r => r.year), datasets: trendC.map(([k, c]) => ({ label: k, data: tr.map(r => r[k]), borderColor: c, backgroundColor: c, ...lineDefaults, pointRadius: 2.5 })) },
+    options: { interaction: { mode: 'index', intersect: false }, scales: { x: { grid: { display: false } }, y: { beginAtZero: true } },
+      plugins: { tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${fmt(c.raw)}` } } } }
+  });
+  legend('lg-trend', trendC);
+  table('t-trend', [['Year', r => r.year], ...Object.keys(tr[0]).filter(k => k !== 'year').map(k => [k, r => fmt(r[k])])], tr);
+  const ru = tr.map(r => r['Russian Federation']), ruMax = Math.max(...ru), ruMaxY = tr[ru.indexOf(ruMax)].year;
+  const bdFirst = tr[0][top[1].country], bdLast = tr[tr.length - 1][top[1].country];
+  const somali = mix.find(r => r.country === 'Somalia');
+  $('f-who').innerHTML = `<b>Key findings</b><ul>
+    <li>${top[0].country}, ${top[1].country} and ${top[2].country} are the top three sources of first permit applications. ${top[1].country} grew from ${fmt(bdFirst)} applications in ${tr[0].year} to ${fmt(bdLast)} in ${tr[tr.length - 1].year}.</li>
+    <li>Russia was the largest source in ${ruMaxY} (${fmt(ruMax)}) and has fallen to ${fmt(ru[ru.length - 1])} in ${tr[tr.length - 1].year}.</li>
+    <li>Countries apply for different reasons: ${mix.slice().sort((a, b) => share(b, 'Studies') - share(a, 'Studies'))[0].country} is mostly students, ${mix.slice().sort((a, b) => share(b, 'Work') - share(a, 'Work'))[0].country} mostly workers${somali ? ', and Somalia almost entirely family' : ''}.</li></ul>`;
+
+  // ---------- 4. Citizenship
+  const cit = D.citizenship_apps_monthly.filter(r => r.month >= '2019-01');
+  new Chart($('c-cit'), {
+    type: 'line',
+    data: { labels: cit.map(r => r.month), datasets: [{ label: 'Applications', data: cit.map(r => r.count), borderColor: C.s1, backgroundColor: C.s1, ...lineDefaults }] },
+    options: { interaction: { mode: 'index', intersect: false },
+      scales: { x: { grid: { display: false }, ticks: { maxRotation: 0, autoSkip: false, callback(v) { const l = this.getLabelForValue(v); return l.endsWith('-01') ? l.slice(0, 4) : ''; } } }, y: { beginAtZero: true } },
+      plugins: { eventLines: { events: D.policy_events.filter(e => e.area === 'Citizenship') }, tooltip: { callbacks: { title: c => monthName(c[0].label), label: c => ` ${fmt(c.raw)} applications` } } } },
+    plugins: [eventLines]
+  });
+  table('t-cit', [['Month', r => r.month], ['Applications', r => fmt(r.count)]], [...D.citizenship_apps_monthly].reverse());
+
+  // Asylum
+  const asy = D.asylum_yearly;
+  const outcomes = [['Protection granted', C.s3], ['Rejected', C.s2], ['Another EU country responsible', C.s1], ['Withdrawn, expired or other', C.other]];
+  new Chart($('c-asy'), {
+    type: 'bar',
+    data: { labels: asy.map(r => D.full_years.includes(r.year) ? r.year : r.year + '*'), datasets: outcomes.map(([k, c]) => ({ label: k, data: asy.map(r => r[k]), backgroundColor: c, borderColor: C.surface, borderWidth: { top: 1, bottom: 1 } })) },
+    options: { interaction: { mode: 'index', intersect: false }, scales: { x: { stacked: true, grid: { display: false } }, y: { stacked: true, beginAtZero: true } },
+      plugins: { tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${fmt(c.raw)}`, footer: c => `Recognition rate: ${pct(asy[c[0].dataIndex].recognition_rate)}` } } } }
+  });
+  legend('lg-asy', outcomes);
+  table('t-asy', [['Year', r => r.year], ['Applications', r => fmt(r.applications)], ['Granted', r => fmt(r['Protection granted'])], ['Rejected', r => fmt(r.Rejected)], ['Recognition', r => pct(r.recognition_rate)]], asy);
+
+  const cm = Object.fromEntries(D.citizenship_apps_monthly.map(r => [r.month, r.count]));
+  const avg = ms => ms.reduce((s, m) => s + (cm[m] || 0), 0) / ms.length;
+  const before = avg(['2024-07', '2024-08', '2024-09']), after = avg(['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06']);
+  const cd = D.citizenship_decisions_yearly, cdLast = cd[cd.length - 1], cdFy = cd.find(r => r.year === fy);
+  const a15 = asy.find(r => r.year === 2015), a16 = asy.find(r => r.year === 2016), aFy = asy.find(r => r.year === fy);
+  $('f-cit').innerHTML = `<b>Key findings</b><ul>
+    <li>People rushed to apply for citizenship before the 8-year rule: about ${fmt(Math.round(before / 50) * 50)} applications a month in Jul–Sep 2024, falling to about ${fmt(Math.round(after / 50) * 50)} a month in the first half of 2025.</li>
+    <li>Citizenship approval was ${pct(cdFy.approval)} in ${fy} and ${pct(cdLast.approval)} so far in ${cdLast.year}${cdLast.year !== fy ? '*' : ''}.</li>
+    <li>Asylum applications peaked at ${fmt(a15.applications)} in 2015 and have been ${fmt(aFy.applications)} in ${fy}. Decisions from the 2015 wave peaked in 2016, when only ${pct(a16.recognition_rate)} were granted protection; in ${fy} it was ${pct(aFy.recognition_rate)}.</li></ul>`;
+}).catch(err => { $('meta').textContent = 'Could not load data: ' + err; });
+</script>
+</body>
+</html>

@@ -33,6 +33,8 @@ jobs:
           if git diff --cached --quiet -- data/lookups data/processed/applications data/processed/decisions; then
             echo "No new data."
           else
-            git commit -m "Update Migri data ($(date -u +%Y-%m-%d))"
+            python scripts/analysis.py
+            git add data docs/data
+            git commit -m "Update Migri data and website ($(date -u +%Y-%m-%d))"
             git push
           fi
