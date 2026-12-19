@@ -1,0 +1,25 @@
+code,en,fi,sv
+1,Family,Perhe,Familj
+2,Work,Työ,Arbete
+3,Studies,Opiskelu,Studier
+4,Other,Muut,Annat
+10,Family,Perhe,Familj
+20,Work,Työ,Arbete
+30,Studies,Opiskelu,Studier
+40,Other,Muut,Annat
+50,Extended permit for a person who has been granted international protection,Kansainvälistä suojelua saaneen jatkolupa,Fortsatt tillstånd för en person som beviljats internationellt skydd
+1001,Studies,Opiskelu,Studier
+1002,Other,Muut,Annat
+1003,Family,Perhe,Familj
+1004,Work,Työ,Arbete
+1005,A family member’s residence card,Perheenjäsenen oleskelukortti,En familjemedlems uppehållskort
+2000,Long-term resident’s EU residence permit for third-country nationals,Pitkään oleskelleen kolmannen maan kansalaisen EU-oleskelulupa,EU-uppehållstillstånd för tredjelandsmedborgare som vistats länge i landet
+2001,Permanent residence permit,Pysyvä oleskelulupa,Permanent uppehållstillstånd
+490001,First application,Ensimmäinen hakemus,Första ansökan
+490002,Subsequent application (before 12 June 2026),Uusintahakemus,Förnyad ansökan
+490003,EU citizen,EU-kansalainen,EU-medborgare
+490004,Internal transfer,Sisäinen siirto,Intern förflyttning
+490005,Subsequent application,Myöhempi hakemus,Efterföljande ansökan
+530001,"Refusal of entry, other reasons","Käännyttäminen, muut syyt","Avvisning, andra orsaker"
+530002,Refusal of entry in connection with a negative residence permit decision,Kielteiseen oleskelulupapäätökseen sisältyvä käännyttäminen,Avvisning i samband med negativt beslut om uppehållstillstånd
+530003,Refusal of entry in connection with a negative asylum decision,Kielteiseen turvapaikkapäätökseen sisältyvä käännyttäminen,Avvisning i samband med negativt asylbeslut

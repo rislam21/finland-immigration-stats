@@ -1,0 +1,19 @@
+code,en,fi,sv
+1,Positive,Myönteinen,Positiv
+2,Negative,Kielteinen,Negativ
+3,Inadmissible,Jätetty tutkimatta,Prövas inte
+4,Expired matter,Asia rauennut,Ärendet har förfallit
+6,Refused entry,Käännytetään,Avvisas
+7,Not refused entry,Ei käännytetä,Avvisas inte
+8,Deportation,Karkotetaan,Utvisas
+9,No deportation,Ei karkoteta,Utvisas ej
+11,"Positive, fixed-term","Myönteinen, määräaikainen","Positiv, tidsbegränsad"
+23,"Positive, with restrictions","Myönteinen, rajoituksin","Positiv, med begränsningar"
+30,Objected to,Vastustetaan,Motsätts
+31,Withdrawal,Hakemus peruutettu,Återkallande
+32,Application not processed,Hakemusta ei käsitelty,Ansökan inte behandlas
+41,Conditional decision on application for release from Finnish citizenship,Ehdollinen vapautumishakemuspäätös,Villkorligt beslut på ansökan om befrielse
+42,No loss of Finnish citizenship,Ei menetä Suomen kansalaisuutta,Förlorar inte finskt medborgarskap
+43,Citizenship status determined,Kansalaisuusasema määritetty,Medborgarskapsstatus bestämd
+44,Loss of Finnish citizenship,Menettää Suomen kansalaisuuden,Förlorar finskt medborgarskap
+99,Cannot be shown,Ei voi näyttää,Kan inte visas

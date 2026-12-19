@@ -1,0 +1,17 @@
+code,en,fi,sv
+1,Asylum,Turvapaikka,Asyl
+2,Subsidiary protection,Toissijainen suojelu,Alternativt skydd
+3,Humanitarian protection,Humanitaarinen suojelu,Humanitärt skydd
+4,Others,Muut,Annat
+5,Negative,Kielteinen,Negativ
+6,Manifestly unfounded,Ilmeisen perusteeton,Uppenbart ogrundad
+7,Dublin,Dublin,Dublin
+8,Received protection from an EU Member State,Saanut suojelua EU-valtiosta,Fått skydd i en EU-stat
+9,Other ground,Muu peruste,Annan grund
+10,Expired,Rauennut,Förfallit
+11,Subsequent application (before 12 June 2026)(no new grounds),Uusintahakemus (ei uusia perusteita),Förnyad ansökan (inga nya grunder)
+12,Subsequent application (no new grounds),Myöhempi hakemus (ei uusia perusteita),Efterföljande ansökan (inga nya grunder)
+15,Implicit withdrawal,Epäsuora peruuttaminen,Implicit återkallande
+16,Explicit withdrawal,Nimenomainen peruuttaminen (hakija peruuttanut hakemuksen),Uttryckligt återkallande
+17,Transfer decision (another member state is responsible),Siirtopäätös (vastuuvaltio muu kuin Suomi),Överföringsbeslut (En annan medlemsstat är ansvarig)
+99,Cannot be shown,Ei voi näyttää,Kan inte visas
